@@ -1,0 +1,437 @@
+@su-boregi|8|60|45|etsiz,bayram,misafir|Kat kat, yumuşacık, emek kokan.
+un=500,yumurta=220,peynir=350,tereyag=140,sut=100,maydanoz=20,tuz=12,su=80
+>Un, yumurta, su ve tuzla sert hamur yoğur, bezelere ayır, dinlendir. [30]
+>Bezeleri incecik aç. Her yufkayı kaynar suda bir dakika haşla, soğuk suya al, süz.
+>Yağlı tepsiye araları tereyağlayarak diz, ortaya peynir ve maydanoz koy, üstünü kapat.
+>Kısık ocakta ya da 190 derece fırında altını üstünü kızart. [40]
+@kol-boregi|6|25|40|misafir|Kıymalı, spiral spiral, üstü nar gibi.
+yufka=540,kiyma=300,sogan=220,yogurt=100,siviyag=60,yumurta=55,susam=9,tuz=8,karabiber=2
+>Kıymayı soğanla kavur, baharatla, soğut. [12]
+>Yoğurt, yağ ve yumurtayı çırp, yufkalara sür.
+>Harcı kenara uzunca koy, sar, tepsiye spiral diz.
+>Kalan sosu sür, susam serp, 180 derecede kızart. [38]
+@sigara-boregi|6|20|12|etsiz,cocuk,ramazan,kolay|Çıtır çıtır, ilk biten tabak.
+yufka=360,peynir=250,maydanoz=20,siviyag=60,yumurta=55
+>Peyniri ez, yumurta ve maydanozla karıştır.
+>Yufkayı üçgenlere kes, geniş kenara harç koy, sar, ucunu suyla yapıştır.
+>Kızgın yağda çevirerek kızart, kâğıt havluya al. [8]
+@ispanakli-borek|8|25|40|etsiz,ekonomik|Bol ıspanaklı, peynirli tepsi böreği.
+yufka=720,ispanak=600,peynir=200,sogan=110,yogurt=150,sut=150,siviyag=80,yumurta=110,corekotu=5,tuz=5
+>Ispanağı soğanla hafifçe çevir, suyunu süz, peynirle karıştır. [8]
+>Yoğurt, süt, yağ ve yumurtayı çırp.
+>Yufkaları sosla ıslatarak kat kat diz, ortaya harcı yay.
+>Üstüne sos ve çörek otu, 180 derecede kızart. [38]
+@gozleme|4|35|15|etsiz,kolay|Sacdan inmiş gibi, tereyağlı.
+un=400,peynir=200,ispanak=250,tereyag=40,tuz=8,su=240
+>Un, su ve tuzla yumuşak hamur yoğur, dört beze yap, dinlendir. [20]
+>Bezeleri ince aç, yarısına peynir ve doğranmış ıspanak koy, kapat.
+>Kızgın tavada iki yüzünü pişir, sıcakken tereyağı sür. [12]
+@lahmacun|6|40|15|misafir,cocuk|İncecik hamur, limon ve maydanozla dür.
+un=500,maya=5,kiyma=350,sogan=110,domates=200,kbiber=90,bsalca=25,sarimsak=8,maydanoz=30,siviyag=20,isot=5,tuz=14,su=310
+>Un, maya, su ve tuzla hamur yoğur, mayalandır. [45]
+>Kıyma ve incecik kıyılmış sebzeleri salça ve baharatla karıştır.
+>Hamuru çok ince aç, harcı bastırarak yay.
+>En yüksek ısıdaki fırında pişir. [8]
+@pide|4|35|18|misafir|Karadeniz usulü, kenarı tereyağlı.
+un=450,maya=5,kiyma=350,sogan=150,ybiber=50,domates=100,tereyag=30,yumurta=55,siviyag=20,tuz=12,karabiber=2,su=270
+>Un, maya, yağ, su ve tuzla hamur yoğur, mayalandır. [45]
+>Kıymayı soğan, biber ve domatesle karıştır.
+>Hamuru kayık şeklinde aç, harcı yay, kenarlarını kıvır, yumurta sür.
+>240 derecede pişir, kenarlarına tereyağı gezdir. [16]
+@kasarli-pide|4|30|16|etsiz,cocuk|Uzayan kaşarın mutluluğu.
+un=450,maya=5,kasar=240,yumurta=110,tereyag=20,siviyag=20,tuz=9,su=270
+>Hamuru yoğur, mayalandır. [45]
+>Kayık şeklinde aç, rendelenmiş kaşarı doldur, kenarlarını kıvır.
+>240 derecede pişir. İstersen son üç dakikada ortasına yumurta kır. [15]
+@pogaca|8|30|25|etsiz,cocuk,misafir|Pamuk gibi, peynirli.
+un=500,maya=10,sut=200,siviyag=100,yumurta=55,seker=13,peynir=200,maydanoz=15,corekotu=5,tuz=8
+>Ilık süt, maya ve şekeri karıştır. Yağ, yumurta akı, un ve tuzla yumuşak hamur yoğur, mayalandır. [50]
+>Bezelere ayır, içine peynir ve maydanoz koyup kapat.
+>Tepside dinlendir, yumurta sarısı ve çörek otu sür. [15]
+>180 derecede kızart. [22]
+@simit|8|40|20|etsiz|Dışı susam, içi yumuşak, sokak kokusu.
+un=500,maya=8,pekmez=80,susam=120,seker=10,siviyag=20,tuz=10,su=300
+>Hamuru yoğur, mayalandır. [45]
+>Parçaları uzun fitil yap, ikisini burup halka şeklinde birleştir.
+>Sulandırılmış pekmeze sonra kavrulmuş susama bula.
+>220 derecede kızart. [18]
+@acma|8|35|20|etsiz,cocuk|Tereyağlı, tel tel ayrılan.
+un=500,maya=10,sut=200,su=80,siviyag=60,tereyag=80,seker=40,yumurtasarisi=18,corekotu=4,tuz=8
+>Hamuru yoğur, mayalandır. [50]
+>Bezeleri aç, tereyağı sür, rulo yapıp bur, halka şekli ver.
+>Tepside dinlendir, yumurta sarısı sür. [20]
+>190 derecede kızart. [18]
+@cig-borek|6|35|15|misafir|Eskişehir usulü, içi sulu sulu.
+un=450,kiyma=300,sogan=220,siviyag=80,tuz=12,karabiber=3,su=330
+>Un, su ve tuzla hamur yoğur, dinlendir. [25]
+>Kıymayı rendelenmiş soğan, baharat ve biraz suyla cıvıkça karıştır.
+>Bezeleri aç, yarısına ince harç sür, kapatıp kenarlarını bastır.
+>Kızgın yağda kızart. [8]
+@pisi|6|20|15|etsiz,cocuk,ekonomik|Pazar kahvaltısının kabaran neşesi.
+un=400,maya=8,seker=8,siviyag=60,tuz=7,su=260
+>Yumuşak bir hamur yoğur, mayalandır. [40]
+>Parçaları elinle yassılt.
+>Kızgın yağda iki yüzünü kabarana kadar kızart. [8]
+@ramazan-pidesi|6|30|20|etsiz,ramazan,ekonomik|İftara beş kala fırın kuyruğu kokusu.
+un=500,maya=10,seker=10,siviyag=20,yogurt=25,yumurtasarisi=18,susam=9,corekotu=6,tuz=10,su=330
+>Yumuşak, ele yapışan bir hamur yoğur, mayalandır. [50]
+>Yuvarlak aç, tepside dinlendir. [15]
+>Yoğurt ve yumurta sarısı sür, parmaklarınla baklava deseni yap, susam ve çörek otu serp.
+>230 derecede kızart. [15]
+@bazlama|6|25|20|etsiz,ekonomik|Tavada pişen köy ekmeği.
+un=500,maya=8,yogurt=100,seker=6,tuz=10,su=230
+>Hamuru yoğur, mayalandır. [45]
+>Altı parçaya böl, bir parmak kalınlığında aç, dinlendir. [15]
+>Kısık ateşte kuru tavada iki yüzünü pişir. [16]
+@katmer-t|6|35|15|etsiz|Tahinli, kat kat, çaya yoldaş.
+un=400,tahin=100,siviyag=40,seker=60,tuz=6,su=240
+>Hamuru yoğur, bezelere ayır, dinlendir. [20]
+>İncecik aç, tahin ve yağ sür, şeker serp, rulo yapıp dola.
+>Elinle yassılt, tavada iki yüzünü pişir. [12]
+@menemen|3|10|15|saglikli,etsiz,kolay,ekonomik|Soğanlı mı soğansız mı, karar sizin.
+yumurta=275,domates=450,ybiber=100,siviyag=20,tereyag=15,tuz=5,pulbiber=2
+>Biberleri yağda çevir. [4]
+>Rendelenmiş domatesi ekle, suyunu çekene kadar pişir. [8]
+>Yumurtaları kır, hafifçe karıştır, cıvık kıvamda ocaktan al. [2]
+@cilbir|2|5|8|saglikli,etsiz,kolay|Sarımsaklı yoğurtta poşe yumurta.
+yumurta=220,yogurt=300,sarimsak=4,tereyag=20,pulbiber=3,sirke=15,tuz=4
+>Kaynayan sirkeli suya yumurtaları tek tek kır, pişir. [3]
+>Sarımsaklı yoğurdu tabağa yay, yumurtaları üstüne al.
+>Pul biberli kızgın tereyağını gezdir.
+@sucuklu|3|3|8|kolay|Kokusu herkesi uyandırır.
+sucuk=120,yumurta=275,tereyag=10,tuz=2
+>Dilim sucukları tereyağında çevir. [3]
+>Yumurtaları kır, sarısı cıvık kalacak şekilde pişir. [4]
+@muhlama|4|3|12|etsiz,kolay|Uzadıkça uzayan Karadeniz kahvaltısı.
+misirunu=60,tereyag=80,kasar=250,tuz=2,su=350
+>Mısır ununu tereyağında kokusu çıkana kadar kavur. [4]
+>Sıcak suyu ekle, karıştır.
+>Peyniri kat, eriyip yağı üstüne çıkana kadar karıştırmadan pişir. [6]
+@omlet|2|3|6|etsiz,kolay,cocuk|Kaşarlı, yumuşacık.
+yumurta=220,kasar=60,sut=30,tereyag=12,tuz=2
+>Yumurta, süt ve tuzu çırp.
+>Tereyağlı tavaya dök, altı tutunca kaşarı serp, katla. [5]
+@krep|4|5|20|etsiz,cocuk,kolay|Tatlısı da olur tuzlusu da.
+un=200,sut=410,yumurta=110,siviyag=20,tereyag=15,tuz=2
+>Hepsini pürüzsüz olana kadar çırp, dinlendir. [15]
+>Yağlı tavaya ince ince dök, iki yüzünü pişir. [16]
+@pankek|4|5|15|etsiz,cocuk,kolay|Puf puf, üstüne bal ve meyve.
+un=200,sut=250,yumurta=110,seker=26,siviyag=20,kabartma=8,bal=40,cilek=100
+>Islakları çırp, un ve kabartma tozunu ekle, fazla karıştırma.
+>Kısık ateşte kepçeyle dök, göz göz olunca çevir. [12]
+>Bal ve çilekle servis et.
+@baklava|20|60|50|etsiz,bayram,misafir|Bayramların kralı, kırk kat incelik.
+baklavayufka=500,ceviz=400,tereyag=250,seker=600,limonsuyu=10,su=450
+>Şeker ve suyu kaynat, limonu ekle, soğut. [12]
+>Yufkaları araları tereyağlayarak diz, yarısında cevizi yay, kalanını üstüne diz.
+>Baklava dilimi kes, kızgın tereyağını dök, 170 derecede kızart. [45]
+>Sıcak baklavaya soğuk şerbeti dök, dinlendir. [240]
+@fistikli-baklava|20|60|45|etsiz,bayram,misafir|Antep yeşili, çıtır hışırtılı.
+baklavayufka=500,fistik=350,sadeyag=230,seker=600,limonsuyu=10,su=430
+>Şerbeti kaynat, ılıt. [12]
+>Yufkaları sade yağla kat kat diz, ortaya çekilmiş fıstığı yay.
+>Kes, yağını gezdir, 175 derecede kızart. [40]
+>Sıcakken şerbeti dök, fıstık serp, dinlendir. [180]
+@sobiyet|16|50|35|etsiz,bayram,misafir|İçinde gizli kaymak.
+baklavayufka=450,fistik=200,sut=400,irmik=45,tereyag=200,seker=500,su=380,limonsuyu=8
+>Süt ve irmiği koyulaşana kadar pişir, soğut. [8]
+>Yufkaları yağlayıp kare kes, krema ve fıstık koy, üçgen katla.
+>180 derecede kızart. [30]
+>Ilık şerbeti sıcak tatlıya dök. [10]
+@kunefe|4|15|20|etsiz,misafir|Peyniri uzayan, şerbeti cızırdayan.
+telkadayif=250,dilperi=200,tereyag=80,seker=200,su=170,limonsuyu=5,fistik=20
+>Şerbeti kaynat, soğut. [10]
+>Kadayıfı doğra, erimiş tereyağıyla iyice harmanla.
+>Yarısını tepsiye bastır, peyniri yay, kalanını kapat.
+>Kısık ateşte iki yüzünü de kızart. [14]
+>Soğuk şerbeti dök, fıstıkla hemen servis et.
+@kadayif|10|20|35|etsiz,bayram,ramazan|Cevizli, çıtır, şerbetli.
+telkadayif=500,ceviz=200,tereyag=150,seker=500,su=450,limonsuyu=8
+>Şerbeti kaynat, soğut. [12]
+>Kadayıfı tereyağıyla harmanla, yarısını tepsiye bastır, cevizi yay, kapat.
+>180 derecede kızart. [32]
+>Soğuk şerbeti dök, dinlendir. [60]
+@burma|10|35|30|etsiz,misafir|Fıstıkla sarılmış altın rulolar.
+telkadayif=500,fistik=250,sadeyag=130,seker=450,su=380,limonsuyu=8
+>Şerbeti hazırla, soğut. [12]
+>Kadayıfı ince yay, fıstığı koy, oklavayla sıkıca sar.
+>Dilimle, yağını gezdir, 180 derecede kızart. [28]
+>Şerbeti dök, dinlendir. [60]
+@ekmek-kadayif|8|10|30|etsiz,misafir|Üstünde kaymağıyla Afyon klasiği.
+ekmekkadayifi=300,seker=500,su=700,limonsuyu=8,kaymak=160,fistik=15
+>Kadayıfı sıcak suyla ıslat, suyunu süz. [10]
+>Şerbeti dök, kısık ateşte şerbetini çekene kadar kaşıklayarak pişir. [28]
+>Soğut, kaymakla servis et.
+@sutlac|6|10|50|etsiz,cocuk,ramazan|Üstü yanık, altı ipek.
+sut=1030,pirinc=90,seker=150,nisasta=24,yumurtasarisi=18,vanilya=5,su=250
+>Pirinci suda yumuşayana kadar haşla. [18]
+>Süt ve şekeri ekle, kaynat. [10]
+>Nişasta ve yumurta sarısını biraz sütle aç, ılıştırıp ekle, koyulaştır. [6]
+>Kâselere koy, su dolu tepside 220 derecede üstünü yak. [15]
+@kazandibi|8|10|30|etsiz,ramazan|Dibi tutsun diye uğraşılan tek tatlı.
+sut=1030,seker=170,pirincunu=60,nisasta=40,tereyag=20,vanilya=5,pudra=30,tarcin=2
+>Süt, şeker, pirinç unu ve nişastayı karıştırarak koyulaşana kadar pişir, tereyağı ve vanilyayı ekle. [15]
+>Tepsiye pudra şekeri serp, muhallebinin bir kısmını dök, ocakta dibini yak. [8]
+>Kalanını dök, soğut, dilimleyip rulo yap. [120]
+@tavukgogsu|8|20|30|ramazan|Saraydan gelen, tel tel sır.
+sut=1030,tavukgogsu=120,seker=180,pirincunu=60,nisasta=40,vanilya=5,tarcin=3
+>Tavuğu haşla, incecik liflere ayır, suyunu değiştirerek yıka. [20]
+>Süt, şeker, pirinç unu ve nişastayı pişir. [12]
+>Tavuğu ekle, çırparak yedir. [8]
+>Tepsiye dök, soğut, tarçınla servis et. [120]
+@muhallebi|6|5|15|etsiz,cocuk,kolay,ramazan|Çocukluğun kâsesi.
+sut=1030,seker=130,nisasta=40,pirincunu=30,tereyag=15,vanilya=5,tarcin=2
+>Süt, şeker, nişasta ve pirinç ununu soğukken karıştır.
+>Orta ateşte karıştırarak koyulaştır. [12]
+>Tereyağı ve vanilyayı ekle, kâselere dök, soğut. [90]
+@keskul|6|10|15|etsiz,ramazan,misafir|Bademli, Osmanlı usulü.
+sut=1030,badem=120,seker=140,nisasta=24,pirincunu=30,hcevizi=12,fistik=15
+>Bademi toz haline getir, sütle kaynat. [5]
+>Şeker, nişasta ve pirinç ununu biraz sütle aç, ekle, koyulaştır. [10]
+>Kâselere dök, soğut, fıstık ve hindistan ceviziyle süsle. [90]
+@gullac|10|20|5|etsiz,ramazan|Ramazan'ın gül kokulu müjdesi.
+gullac=280,sut=1540,seker=300,ceviz=130,gulsuyu=20,nar=85,fistik=20
+>Süt ve şekeri ısıt, ılıyınca gül suyunu ekle. [5]
+>Yaprakları parlak yüzü üstte, sütle ıslatarak diz.
+>Yarısında cevizi serp, kalanını dizip kalan sütü dök.
+>Dolapta dinlendir, nar ve fıstıkla süsle. [120]
+@asure|14|20|90|etsiz,saglikli|Komşuya giden kâsenin bereketi.
+bugday=285,hnohut=165,hfasulye=175,seker=350,kayisi=100,incir=100,kuruuzum=100,portakal=90,ceviz=60,findik=40,nar=100,tarcin=3,su=2500
+>Buğdayı geceden ıslat, yumuşayana kadar haşla. [60]
+>Nohut, fasulye ve doğranmış kuru meyveleri ekle. [15]
+>Şekeri ve portakalı kat, kaynat. [10]
+>Kâselere dök, ceviz, fındık, nar ve tarçınla süsle.
+@revani|12|15|35|etsiz,ramazan,misafir|İrmikli, portakal kokulu, sünger gibi.
+irmik=170,un=120,yumurta=220,seker=600,yogurt=230,siviyag=95,kabartma=10,limonkabuk=6,hcevizi=12,su=600
+>Şekerin 400 gramını suyla kaynat, soğut. [12]
+>Yumurta ve kalan şekeri köpürt, yoğurt, yağ, irmik, un ve kabartma tozunu ekle.
+>175 derecede pişir. [32]
+>Sıcak keke soğuk şerbeti dök, dinlendir. [60]
+@sekerpare|12|25|25|etsiz,ramazan,bayram|Ağızda dağılan, fındık göbekli.
+un=360,irmik=85,tereyag=150,pudra=100,yumurta=55,kabartma=8,findik=25,seker=500,su=500,limonsuyu=8
+>Şerbeti kaynat, ılıt. [12]
+>Tereyağı, pudra şekeri, yumurta, irmik, un ve kabartma tozuyla yumuşak hamur yoğur.
+>Yuvarla, ortasına fındık bastır, 175 derecede kızart. [23]
+>Sıcak tatlıya ılık şerbeti dök, dinlendir. [45]
+@kemalpasa|8|5|25|etsiz,kolay,ramazan|Peynirli toplar, şerbetle şişen.
+kemalpasa=250,seker=450,su=900,limonsuyu=8,kaymak=100,fistik=15
+>Şeker, su ve limonu kaynat. [5]
+>Tatlıları at, kısık ateşte şerbetini çekip şişene kadar pişir. [18]
+>Ilıt, kaymakla servis et.
+@lokma|10|20|25|etsiz,ekonomik|Hayır lokması, çıtır ve ballı.
+un=360,maya=8,seker=410,siviyag=100,nisasta=16,tuz=3,su=620,limonsuyu=8
+>Un, maya, nişasta ve ılık suyla cıvık hamur yap, mayalandır. [45]
+>Şerbeti kaynat, soğut. [10]
+>Hamuru avucundan sıkıp kaşıkla kızgın yağa at, kızart. [12]
+>Sıcakken soğuk şerbete at, süz.
+@tulumba|10|25|25|etsiz,ramazan|Dışı çıtır, içi şerbet dolu.
+un=300,irmik=30,nisasta=24,yumurta=165,tereyag=50,siviyag=100,seker=500,limonsuyu=8,su=850
+>Şerbeti kaynat, soğut. [12]
+>Su ve tereyağını kaynat, unu ekle, tencereden ayrılana kadar kavur. Ilıyınca yumurta, irmik ve nişastayı yedir. [8]
+>Sıkma torbasıyla ılık yağa sık, kısık ateşte kızart. [14]
+>Soğuk şerbete at, süz.
+@irmik-helva|8|5|30|etsiz,kolay|Kavruldukça evi saran koku.
+irmik=340,tereyag=130,camfistik=35,seker=300,sut=510,su=150
+>İrmik ve fıstığı tereyağında kısık ateşte rengi dönene kadar kavur. [20]
+>Süt, su ve şekeri ısıt, irmiğe dikkatle dök, suyunu çeksin. [5]
+>Kapağını kapatıp demlendir. [15]
+@un-helva|8|3|30|etsiz,ekonomik|Sabırla kavrulan, kaşıkla şekillenen.
+un=240,tereyag=130,seker=250,ceviz=40,su=300
+>Şeker ve suyu ısıt, erit. [4]
+>Unu tereyağında karamel rengi olana kadar kavur. [22]
+>Şerbeti dök, hızla karıştır, toparlansın. Kaşıkla şekil ver, cevizle süsle. [4]
+@kabak-tatli|6|10|50|etsiz,kolay|Cevizli, tahinli, kış tatlısı.
+balkabagi=1200,seker=300,ceviz=60,tahin=50
+>Dilim kabağın üstüne şekeri serp, suyunu salması için beklet. [120]
+>Kendi suyunda kısık ateşte pişir. [45]
+>Tahin ve cevizle servis et.
+@ayva|6|15|60|etsiz,misafir|Yakut kırmızısı, kaymaklı.
+ayva=900,seker=280,karanfil=1,kaymak=100,ceviz=30,su=400
+>Ayvaları soy, ikiye böl, çekirdeklerini tencereye at ki rengi versin.
+>Şeker, karanfil ve suyu ekle, kısık ateşte pişir. [55]
+>Soğut, kaymak ve cevizle servis et.
+@incir|6|15|20|etsiz,kolay,saglikli|İçi ceviz dolu, sütlü.
+incir=360,ceviz=100,sut=300,seker=50,tarcin=2
+>İncirleri sıcak suda yumuşat. [10]
+>İçlerini cevizle doldur, tencereye diz.
+>Süt ve şekeri dök, kısık ateşte pişir. [15]
+@trilece|12|20|35|etsiz,misafir|Üç sütlü, karamelli bulut.
+yumurta=275,seker=250,un=180,kabartma=10,sut=510,krema=300,vanilya=5,tereyag=20
+>Yumurta ve şekerin yarısını iyice köpürt, un ve kabartma tozunu ele. 175 derecede pişir. [28]
+>Süt ve kremanın 200 gramını karıştır, ılık keke dök, çeksin. [60]
+>Kalan şekeri erit, tereyağı ve kremayla karamel yap, üstüne yay. [7]
+>Dolapta dinlendir. [180]
+@profiterol|10|35|45|etsiz,misafir,cocuk|Çikolata sosunda krema topları.
+un=150,tereyag=80,yumurta=220,sut=770,seker=150,nisasta=40,yumurtasarisi=36,cikolata=160,krema=100,su=250
+>Su ve tereyağını kaynat, unu ekleyip kavur, ılıyınca yumurtaları tek tek yedir. [6]
+>Küçük küçük sık, 200 derecede kabart, fırını açma. [28]
+>Süt, şeker, nişasta ve yumurta sarısından krema pişir, soğut, topların içine doldur. [10]
+>Çikolatayı kremayla erit, üstüne dök.
+@supangle|6|5|15|etsiz,cocuk,kolay|Yoğun kakaolu, altında kek sürprizi.
+sut=820,seker=150,kakao=35,un=32,nisasta=16,cikolata=80,tereyag=20,biskuvi=60
+>Süt, şeker, kakao, un ve nişastayı karıştırarak pişir. [12]
+>Çikolata ve tereyağını ekle, erit.
+>Kâselerin dibine bisküvi kır, üstüne dök, soğut. [90]
+@magnolia|6|15|12|etsiz,cocuk,misafir|Çilekli, kat kat, kaşık kaşık.
+sut=615,seker=120,nisasta=24,un=16,yumurtasarisi=18,krema=200,bebebiskuvi=165,cilek=300,vanilya=5
+>Süt, şeker, nişasta, un ve yumurta sarısını pişir, vanilyayı ekle, soğut. [10]
+>Çırpılmış kremayı yedir.
+>Bardağa sırayla kırık bisküvi, krema ve çilek diz, dinlendir. [90]
+@mozaik|10|20|0|etsiz,cocuk,kolay,misafir|Pişmeyen pasta, bitmeyen sevgi.
+biskuvi=350,tereyag=120,kakao=35,seker=120,sut=150,cikolata=80,ceviz=50
+>Tereyağı, süt, şeker ve kakaoyu ısıt, çikolatayı içinde erit. [5]
+>Kırılmış bisküvi ve cevizle karıştır.
+>Streçle rulo yap, buzlukta dondur, dilimle. [180]
+@kek|10|15|40|etsiz,cocuk,kolay|Çay saatinin iki renkli klasiği.
+un=300,yumurta=165,seker=200,sut=200,siviyag=140,kakao=18,kabartma=10,vanilya=5
+>Yumurta ve şekeri köpürt, süt ve yağı ekle.
+>Un, kabartma tozu ve vanilyayı kat, hamurun üçte birine kakao karıştır.
+>Kalıba sırayla dök, 170 derecede pişir. [40]
+@islak-kek|12|15|30|etsiz,cocuk,kolay|Sosu içine işleyen çikolata aşkı.
+yumurta=165,seker=250,sut=410,siviyag=185,un=240,kakao=48,kabartma=10,cikolata=80,vanilya=5
+>Yumurta, şeker, süt, yağ ve kakaoyu çırp, bir bardağını sos için ayır.
+>Kalana un, kabartma tozu ve vanilya ekle, 175 derecede pişir. [28]
+>Ayırdığın karışımda çikolatayı erit, sıcak keke dök, dinlendir. [30]
+@havuclu-kek|12|15|45|etsiz,cocuk|Tarçın ve ceviz kokusu.
+havuc=300,un=270,yumurta=165,seker=200,siviyag=150,ceviz=80,tarcin=5,kabartma=10
+>Yumurta ve şekeri köpürt, yağı ekle.
+>Un, tarçın ve kabartma tozunu kat, rendelenmiş havuç ve cevizi karıştır.
+>170 derecede pişir. [45]
+@elmali-kurabiye|10|30|25|etsiz,cocuk,misafir|Ağızda dağılan, elması tarçınlı.
+un=400,tereyag=180,yogurt=75,pudra=60,yumurta=55,elma=450,ceviz=50,seker=50,tarcin=4,kabartma=8
+>Rendelenmiş elmayı şekerle pişir, tarçın ve cevizi ekle, soğut. [10]
+>Diğer malzemelerle yumuşak bir hamur yoğur.
+>Üçgen kes, harcı koyup sar, 175 derecede pişir. [23]
+>Üstüne pudra şekeri ele.
+@un-kurabiye|10|15|20|etsiz,bayram,kolay|Pudra şekerine bulanmış.
+un=350,tereyag=200,pudra=120,nisasta=40,vanilya=5
+>Yumuşak tereyağı ve pudra şekerini çırp, un ve nişastayla yoğur.
+>Şekil ver, 160 derecede rengi dönmeden pişir. [18]
+>Soğuyunca pudra şekeri ele.
+@kurabiye|12|15|13|etsiz,cocuk,kolay|Kenarı çıtır, ortası yumuşak.
+un=250,tereyag=130,seker=150,yumurta=55,cikolata=160,kabartma=5,vanilya=5,tuz=2
+>Tereyağı ve şekeri krema gibi çırp, yumurtayı ekle.
+>Un, kabartma tozu ve doğranmış çikolatayı kat, dolapta dinlendir. [30]
+>Top top diz, 180 derecede pişir. [12]
+@aci-badem|10|15|20|etsiz,misafir|Dışı çatlak, içi sakız gibi.
+badem=250,seker=230,yumurtaaki=80
+>Bademi incecik çek, şeker ve yumurta akıyla karıştır.
+>Kısık ateşte ılıyana kadar karıştır. [5]
+>Kâğıda sık, ortasına badem koy, 160 derecede pişir. [18]
+@kavala|12|15|22|etsiz,bayram,misafir|Bademli, pudra şekerli hilaller.
+un=350,tereyag=200,pudra=130,badem=130,vanilya=5
+>Bademi hafifçe kavur, iri çek. [6]
+>Tereyağı ve şekerin yarısını çırp, un ve bademle yoğur.
+>Hilal şekli ver, 170 derecede pişir, pudra şekerine bula. [20]
+@cheesecake|12|25|60|etsiz,misafir|Limon soslu, serin, zarif.
+biskuvi=200,tereyag=80,labne=600,krema=200,yumurta=165,seker=200,nisasta=30,limonsuyu=90,limonkabuk=6,su=100
+>Bisküviyi çek, tereyağıyla karıştırıp kalıba bastır, dolaba koy.
+>Labne, şekerin çoğu, yumurta, krema ve nişastanın yarısını fazla köpürtmeden çırp.
+>150 derecede pişir, fırında soğut. [55]
+>Limon, kalan şeker, nişasta ve suyu koyulaştır, üstüne dök, dinlendir. [240]
+@sansebastian|10|15|35|etsiz,misafir,kolay|Üstü yanık, içi akışkan.
+krempeynir=600,seker=200,yumurta=220,krema=300,un=16
+>Krem peynir ve şekeri çırp, yumurtaları tek tek ekle.
+>Krema ve unu kat, buruşturulmuş kâğıt serili kalıba dök.
+>220 derecede üstü yanana kadar pişir, dolapta soğut. [33]
+@tiramisu|10|25|10|etsiz,misafir|Kahveli, kremalı, bir gece sabırlı.
+kedidili=250,labne=400,krema=200,sut=410,seker=140,yumurtasarisi=36,nisasta=20,un=12,kahve=8,kakao=12,su=300
+>Süt, şeker, yumurta sarısı, un ve nişastayı pişir, soğut. [10]
+>Labne ve çırpılmış kremayı yedir.
+>Kedi dillerini kahveye batırıp diz, kremayı yay, bir kat daha yap.
+>Kakao ele, dolapta dinlendir. [360]
+@ekler|10|35|40|etsiz,misafir,cocuk|Pastane vitrininden eve.
+un=150,tereyag=80,yumurta=220,sut=510,seker=120,nisasta=30,yumurtasarisi=36,cikolata=120,krema=80,su=250
+>Su ve tereyağını kaynat, unu kavur, yumurtaları yedir. [6]
+>Parmak şeklinde sık, 200 derecede kabart. [30]
+>Pastacı kreması pişir, soğut, içlerini doldur. [10]
+>Eritilmiş çikolatayla kapla.
+@yas-pasta|12|40|30|etsiz,misafir,cocuk|Doğum günleri ve güzel haberler için.
+yumurta=275,seker=250,un=180,kabartma=8,krema=500,sut=410,nisasta=40,cilek=300,muz=240,vanilya=5
+>Yumurta ve şekerin çoğunu köpürt, un ve kabartma tozunu ele, 175 derecede pişir. [28]
+>Süt, kalan şeker ve nişastadan muhallebi yap, soğut, kremanın yarısını yedir. [8]
+>Pandispanyayı böl, sütle ıslat, krema ve meyveyle katla.
+>Dışını kremayla kapla, çilekle süsle, dinlendir. [120]
+@elmali-turta|10|30|45|etsiz,misafir|Tarçınlı elmalar, tereyağlı hamur.
+un=350,tereyag=200,seker=130,yumurta=55,elma=900,tarcin=5,nisasta=16,limonsuyu=15
+>Un, tereyağı, biraz şeker ve yumurtayla hamur yap, dolapta dinlendir. [30]
+>Dilim elmaları şeker, tarçın, limon ve nişastayla karıştır.
+>Hamurun yarısını kalıba yay, elmaları doldur, kalanını şerit şerit kapat.
+>180 derecede kızart. [43]
+@cevizli-sucuk|20|40|60|etsiz,saglikli|İpe dizilmiş cevizler, pekmez ceketi.
+ceviz=400,pekmez=700,un=60,nisasta=60,su=700
+>Cevizleri ipe diz.
+>Pekmez, su, un ve nişastayı karıştırarak koyulaştır. [25]
+>Cevizleri batır, as, kurudukça tekrar batır. Birkaç gün kurusun.
+@lokum|24|20|75|etsiz,bayram,misafir|Kahvenin yanındaki yumuşacık küp.
+seker=700,nisasta=140,fistik=100,limonsuyu=15,gulsuyu=15,pudra=50,su=900
+>Şeker, limon ve suyun bir kısmını kaynat. [12]
+>Nişastayı kalan suyla pişir, şerbeti azar azar yedir. [10]
+>Kısık ateşte sakızlaşana kadar karıştırarak pişir. [50]
+>Fıstık ve gül suyunu ekle, kalıba dök, bir gece beklet, pudra şekerine bula.
+@halka-tatli|8|25|25|etsiz|Sokak tezgâhının çıtır halkası.
+un=300,irmik=40,nisasta=24,yumurta=110,siviyag=120,seker=450,limonsuyu=8,su=800
+>Şerbeti kaynat, soğut. [12]
+>Suyu kaynat, unu ekleyip kavur, ılıyınca yumurta, irmik ve nişastayı yedir. [8]
+>Halka halka sık, kısık yağda kızart. [15]
+>Soğuk şerbete at, süz.
+@laz-boregi|15|50|45|etsiz,misafir,bayram|Baklava yufkasında karabiberli muhallebi.
+baklavayufka=500,sut=1030,nisasta=80,seker=550,yumurtasarisi=36,tereyag=180,karabiber=1,su=400,limonsuyu=8
+>Süt, biraz şeker, nişasta ve yumurta sarısını pişir, karabiberi ekle, soğut. [12]
+>Yufkaların yarısını yağlayarak diz, muhallebiyi yay, kalanını kapat.
+>Dilimle, 175 derecede kızart. [40]
+>Ilık şerbeti dök, dinlendir. [60]
+@hosmerim|8|5|30|etsiz|Balıkesir'in tuzsuz peynir helvası.
+lor=500,irmik=60,seker=200,tereyag=40,yumurtasarisi=36
+>Tuzsuz peyniri tereyağında eriyene kadar karıştır. [10]
+>İrmiği ekle, kavur. [10]
+>Şekeri ve yumurta sarısını kat, toparlanana kadar pişir. [8]
+@zerde|8|10|35|etsiz|Safran sarısı, düğün sofrası.
+pirinc=95,seker=220,safran=0.4,nisasta=24,kusuzumu=20,camfistik=15,nar=60,gulsuyu=15,su=1200
+>Pirinci suda iyice yumuşat. [22]
+>Şeker, safranlı su ve nişastayı ekle, koyulaştır. [8]
+>Gül suyunu kat, kâselere dök, üzüm, fıstık ve narla süsle, soğut. [90]
+@firin-elma|4|10|35|etsiz,saglikli,kolay|Hafif, tarçınlı, suçluluk yok.
+elma=720,ceviz=60,bal=40,tarcin=4,kuruuzum=30,tereyag=15
+>Elmaların ortasını oy.
+>Ceviz, üzüm, bal ve tarçını karıştırıp doldur, üstüne tereyağı koy.
+>180 derecede yumuşayana kadar pişir. [33]
+@dondurma|8|15|15|etsiz,cocuk|Salepli, sakız gibi uzayan.
+sut=1030,krema=200,seker=220,salep=12,vanilya=5
+>Salebi şekerle karıştır, soğuk süte yedir.
+>Kısık ateşte koyulaşana kadar pişir, kremayı ekle, soğut. [15]
+>Buzluğa koy, üç kez çıkarıp çırp. [300]
+@vazo-puding|6|15|12|etsiz,cocuk,kolay|Muz, bisküvi, krema, kat kat.
+sut=820,seker=110,nisasta=32,un=16,yumurtasarisi=18,muz=360,biskuvi=120,vanilya=5,tereyag=15
+>Süt, şeker, nişasta, un ve yumurta sarısını pişir, tereyağı ve vanilyayı ekle. [11]
+>Kâseye bisküvi, muz ve pudingi sırayla diz.
+>Dolapta dinlendir. [120]
+@ayran|4|5|0|saglikli,etsiz,kolay,ramazan|Köpüklü, buz gibi.
+yogurt=500,tuz=4,su=450
+>Yoğurt, su ve tuzu köpürene kadar çırp, soğuk servis et.
+@limonata|6|15|0|etsiz,kolay,cocuk|Naneli, ev yapımı ferahlık.
+limonsuyu=225,limonkabuk=12,seker=180,tnane=10,su=1200
+>Limon kabuğunu şekerle ov, dinlendir. [15]
+>Limon suyu ve suyu ekle, şeker eriyene kadar karıştır, süz.
+>Nane ve buzla servis et.
+@komposto|6|5|20|etsiz,kolay,ramazan|Pilavın yanındaki tatlı serinlik.
+kayisi=200,seker=100,karanfil=0.5,su=1200
+>Kayısıları yıka, suyla kaynat. [12]
+>Şeker ve karanfili ekle, pişir, soğut. [5]
+@serbet|8|10|20|etsiz,ramazan,misafir|Vişneli, tarçınlı, karanfilli.
+visne=400,seker=180,tarcin=2,karanfil=0.8,su=1500
+>Vişneleri baharatla kaynat. [15]
+>Şekeri ekle, erit, süz. [3]
+>Dolapta iyice soğut. [180]
+@salep|4|2|12|etsiz,kolay|Üstü tarçınlı, eldiven ısıtan.
+sut=1030,salep=14,seker=60,tarcin=2
+>Salebi şekerle karıştır, soğuk süte ekle.
+>Kısık ateşte karıştırarak koyulaştır. [10]
+>Bol tarçınla servis et.
+@hanim-gobegi|12|25|25|etsiz,ramazan,misafir|Ortası çukur, şerbeti bol saray tatlısı.
+un=300,tereyag=60,yumurta=165,irmik=30,siviyag=100,seker=500,limonsuyu=8,su=950
+>Şerbeti kaynat, soğut. [12]
+>Su ve tereyağını kaynat, unu ekle, tencereden ayrılana kadar kavur. [6]
+>Ilıyınca yumurtaları ve irmiği yedir. Yuvarla, ortasını parmağınla çukurlaştır.
+>Ilık yağda kısık ateşte kızart. [15]
+>Sıcakken soğuk şerbete at, süz.

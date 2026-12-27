@@ -1,0 +1,194 @@
+# kod|ad|reyon|100 g için kcal,protein,yağ,karbonhidrat,lif|1 ölçü (ad=gram; ...)|kaynak (USDA SR Legacy; T = etiket/TürKomp tipik değeri)
+kmercimek|Kırmızı mercimek|bakliyat|358,23.9,2.2,63.1,10.8|su bardağı=190|Lentils, pink or red, raw
+ymercimek|Yeşil mercimek|bakliyat|352,24.6,1.1,63.4,10.7|su bardağı=190|Lentils, raw
+bulgur|Pilavlık bulgur|bakliyat|342,12.3,1.3,75.9,12.5|su bardağı=180|Bulgur, dry
+ibulgur|İnce bulgur|bakliyat|342,12.3,1.3,75.9,12.5|su bardağı=170|Bulgur, dry
+pirinc|Pirinç|bakliyat|358,6.5,0.5,79.2,2.8|su bardağı=190|Rice, white, short-grain, enriched, uncooked
+fasulye|Kuru fasulye|bakliyat|333,23.4,0.8,60.3,15.2|su bardağı=180|Beans, white, mature seeds, raw
+barbunya|Barbunya|bakliyat|335,23,1.2,60,24.7|su bardağı=180|Beans, cranberry (roman), mature seeds, raw
+nohut|Nohut|bakliyat|378,20.5,6,63,12.2|su bardağı=180|Chickpeas, mature seeds, raw
+hnohut|Haşlanmış nohut|bakliyat|164,8.9,2.6,27.4,7.6|su bardağı=165|Chickpeas, cooked, boiled
+hfasulye|Haşlanmış kuru fasulye|bakliyat|139,9.7,0.4,25.1,6.3|su bardağı=175|Beans, white, cooked, boiled
+bakla|Kuru iç bakla|bakliyat|341,26.1,1.5,58.3,25|su bardağı=170|Broadbeans, mature seeds, raw
+bugday|Aşurelik buğday|bakliyat|342,11.3,1.7,75.9,12.2|su bardağı=190|Wheat, hard white
+firik|Firik|bakliyat|342,12.3,1.3,75.9,12.5|su bardağı=175|Bulgur, dry
+sehriye|Şehriye|bakliyat|371,13,1.5,74.7,3.2|yemek kaşığı=12|Pasta, dry, enriched
+makarna|Makarna|bakliyat|371,13,1.5,74.7,3.2|paket=500|Pasta, dry, enriched
+eriste|Ev eriştesi|bakliyat|384,14.2,4.4,71.3,3.3|su bardağı=90|Noodles, egg, dry, enriched
+tarhana|Toz tarhana|bakliyat|340,13,3.5,64,4|yemek kaşığı=12|T
+un|Un|bakliyat|364,10.3,1,76.3,2.7|su bardağı=120;yemek kaşığı=8|Wheat flour, white, all-purpose
+irmik|İrmik|bakliyat|360,12.7,1.1,72.8,3.9|su bardağı=170|Semolina, enriched
+nisasta|Nişasta|bakliyat|381,0.3,0.1,91.3,0.9|yemek kaşığı=8|Cornstarch
+misirunu|Mısır unu|bakliyat|361,6.9,3.9,76.8,7.3|su bardağı=130|Corn flour, whole-grain
+pirincunu|Pirinç unu|bakliyat|366,6,1.4,80.1,2.4|yemek kaşığı=10|Rice flour, white
+galeta|Galeta unu|bakliyat|395,13.4,5.3,72,4.5|yemek kaşığı=8|Bread, crumbs, dry, grated
+kiyma|Dana kıyma|et|254,17.2,20,0,0||Beef, ground, 80% lean, raw
+kuzukiyma|Kuzu kıyma|et|282,16.6,23.4,0,0||Lamb, ground, raw
+dana|Dana kuşbaşı|et|128,21.8,4.5,0.2,0||Beef, chuck for stew, raw
+kuzu|Kuzu kuşbaşı|et|134,20.2,5.3,0,0||Lamb, cubed for stew, raw
+kuzubut|Kuzu but/kol|et|201,18.6,13.5,0,0||Lamb, leg, shank half, lean and fat, raw
+kuzuincik|Kuzu incik|et|186,18.4,12.1,0.7,0|adet=350|Lamb, hind-shank, lean and fat, raw
+tavukgogsu|Tavuk göğsü|et|120,22.5,2.6,0,0||Chicken, breast, skinless, raw
+tavukbut|Kemiksiz tavuk but|et|121,19.7,4.1,0,0||Chicken, thigh, meat only, raw
+tavuk|Derili tavuk parça|et|215,18.6,15.1,0,0||Chicken, meat and skin, raw
+iskembe|İşkembe|et|85,12.1,3.7,0,0||Beef, tripe, raw
+paca|Kuzu/dana paça|et|150,20,8,0,0||T
+doner|Yaprak döner eti|et|215,18.6,15,0,0||Beef, ground, 85% lean, raw
+sucuk|Sucuk|et|332,18.2,28,0.3,0|dilim=8|Sausage, beef, fresh, cooked
+sosis|Sosis|et|322,11.4,29.6,2.7,0|adet=40|T
+hamsi|Hamsi|balık|131,20.4,4.8,0,0||Fish, anchovy, european, raw
+levrek|Levrek|balık|97,18.4,2,0,0|adet=350|Fish, sea bass, raw
+somon|Somon|balık|208,20.4,13.4,0,0|dilim=180|Fish, salmon, Atlantic, farmed, raw
+uskumru|Uskumru fileto|balık|205,18.6,13.9,0,0|adet=130|Fish, mackerel, Atlantic, raw
+tereyag|Tereyağı|süt|717,0.8,81.1,0.1,0|yemek kaşığı=14|Butter, without salt
+sadeyag|Sade yağ|süt|900,0,100,0,0|yemek kaşığı=13|Butter, clarified
+zeytinyagi|Zeytinyağı|temel|884,0,100,0,0|yemek kaşığı=13|Oil, olive
+siviyag|Ayçiçek yağı|temel|884,0,100,0,0|yemek kaşığı=13;su bardağı=185|Oil, sunflower
+yumurta|Yumurta|süt|143,12.6,9.5,0.7,0|adet=55|Egg, whole, raw
+yumurtasarisi|Yumurta sarısı|süt|322,15.9,26.5,3.6,0|adet=18|Egg, yolk, raw
+yumurtaaki|Yumurta akı|süt|52,10.9,0.2,0.7,0|adet=35|Egg, white, raw
+sut|Süt|süt|61,3.1,3.2,4.8,0|su bardağı=205;litre=1030|Milk, whole
+yogurt|Yoğurt|süt|61,3.5,3.2,4.7,0|su bardağı=230;yemek kaşığı=25|Yogurt, plain, whole milk
+syogurt|Süzme yoğurt|süt|97,9,5,4,0|yemek kaşığı=30|T
+peynir|Beyaz peynir|süt|265,14.2,21.5,3.9,0|kibrit kutusu=30|Cheese, feta
+kasar|Kaşar peyniri|süt|403,22.9,33.3,3.4,0|su bardağı rendesi=90|Cheese, cheddar
+dilperi|Tuzsuz künefe peyniri|süt|299,22.2,22.1,2.4,0||Cheese, mozzarella, whole milk
+lor|Lor peyniri|süt|150,7.5,10.2,7.3,0|su bardağı=200|Cheese, ricotta
+krema|Krema|süt|340,2.8,36.1,2.8,0|paket=200|Cream, heavy whipping
+kaymak|Kaymak|süt|585,2,62,3.5,0|yemek kaşığı=20|T
+labne|Labne|süt|240,6,22,5,0|paket=200|T
+krempeynir|Krem peynir|süt|350,6.2,34.4,5.5,0|paket=300|Cheese, cream
+dondurma|Sade dondurma|süt|207,3.5,11,23.6,0.7|top=50|Ice creams, vanilla
+seker|Toz şeker|temel|387,0,0,100,0|su bardağı=200;yemek kaşığı=13|Sugars, granulated
+pudra|Pudra şekeri|temel|389,0,0,99.8,0|su bardağı=120;yemek kaşığı=8|Sugars, powdered
+bal|Bal|temel|304,0.3,0,82.4,0.2|yemek kaşığı=21|Honey
+pekmez|Üzüm pekmezi|temel|290,0,0.1,74.7,0|yemek kaşığı=20|Molasses
+kakao|Kakao|temel|228,19.6,13.7,57.9,37|yemek kaşığı=6|Cocoa, dry powder, unsweetened
+cikolata|Bitter çikolata|temel|546,4.9,31.3,61.2,7|paket=80|Chocolate, dark, 45-59%
+ceviz|Ceviz içi|kuruyemiş|654,15.2,65.2,13.7,6.7|su bardağı=110|Nuts, walnuts, english
+fistik|Antep fıstığı|kuruyemiş|560,20.2,45.3,27.2,10.6|su bardağı=120|Nuts, pistachio, raw
+badem|Badem|kuruyemiş|579,21.2,49.9,21.6,12.5|su bardağı=140|Nuts, almonds
+findik|Fındık|kuruyemiş|628,15,60.8,16.7,9.7|su bardağı=130|Nuts, hazelnuts
+camfistik|Dolmalık fıstık|kuruyemiş|673,13.7,68.4,13.1,3.7|yemek kaşığı=9|Nuts, pine nuts
+susam|Susam|kuruyemiş|573,17.7,49.7,23.4,11.8|yemek kaşığı=9|Seeds, sesame, whole
+tahin|Tahin|kuruyemiş|592,17.4,53,21.5,4.7|yemek kaşığı=16|Seeds, sesame butter, tahini
+hcevizi|Hindistan cevizi|kuruyemiş|660,6.9,64.5,23.7,16.3|yemek kaşığı=6|Nuts, coconut meat, dried
+kuruuzum|Kuru üzüm|kuruyemiş|301,3.3,0.2,80,3.3|su bardağı=145|Raisins, golden
+kusuzumu|Kuş üzümü|kuruyemiş|290,3.4,0.2,77,4.4|yemek kaşığı=9|Currants, zante, dried
+incir|Kuru incir|kuruyemiş|249,3.3,0.9,63.9,9.8|adet=20|Figs, dried
+kayisi|Kuru kayısı|kuruyemiş|241,3.4,0.5,62.6,7.3|adet=8|Apricots, dried
+domates|Domates|sebze|18,0.9,0.2,3.9,1.2|adet=130|Tomatoes, red, raw
+salca|Domates salçası|temel|82,4.3,0.5,18.9,4.1|yemek kaşığı=18|Tomato paste
+bsalca|Biber salçası|temel|90,4,1.5,17,4|yemek kaşığı=18|T
+sogan|Kuru soğan|sebze|40,1.1,0.1,9.3,1.7|adet=110|Onions, raw
+ysogan|Yeşil soğan|sebze|32,1.8,0.2,7.3,2.6|dal=15|Onions, spring
+sarimsak|Sarımsak|sebze|149,6.4,0.5,33.1,2.1|diş=4|Garlic, raw
+patlican|Patlıcan|sebze|25,1,0.2,5.9,3|adet=250|Eggplant, raw
+ybiber|Yeşil biber|sebze|20,0.9,0.2,4.6,1.7|adet=25|Peppers, sweet, green
+dbiber|Dolmalık biber|sebze|20,0.9,0.2,4.6,1.7|adet=80|Peppers, sweet, green
+kbiber|Kapya biber|sebze|26,1,0.3,6,2.1|adet=90|Peppers, sweet, red
+kabak|Kabak|sebze|17,1.2,0.3,3.1,1|adet=200|Squash, zucchini
+balkabagi|Bal kabağı|sebze|26,1,0.1,6.5,0.5|dilim=250|Pumpkin, raw
+havuc|Havuç|sebze|41,0.9,0.2,9.6,2.8|adet=80|Carrots, raw
+patates|Patates|sebze|77,2,0.1,17.5,2.1|adet=150|Potatoes, raw
+ispanak|Ispanak|sebze|23,2.9,0.4,3.6,2.2|demet=500|Spinach, raw
+lahana|Beyaz lahana|sebze|25,1.3,0.1,5.8,2.5||Cabbage, raw
+kirmizilahana|Kırmızı lahana|sebze|31,1.4,0.2,7.4,2.1||Cabbage, red
+karalahana|Karalahana|sebze|32,3,0.6,5.4,4|bağ=400|Collards, raw
+karnabahar|Karnabahar|sebze|25,1.9,0.3,5,2||Cauliflower, raw
+brokoli|Brokoli|sebze|34,2.8,0.4,6.6,2.6||Broccoli, raw
+pirasa|Pırasa|sebze|61,1.5,0.3,14.2,1.8|adet=150|Leeks, raw
+kereviz|Kereviz|sebze|42,1.5,0.3,9.2,1.8|adet=300|Celeriac, raw
+enginar|Enginar kalbi|sebze|47,3.3,0.1,10.5,5.4|adet=80|Artichokes, raw
+bamya|Bamya|sebze|33,1.9,0.2,7.5,3.2||Okra, raw
+bezelye|Bezelye|sebze|81,5.4,0.4,14.4,5.7|su bardağı=145|Peas, green, raw
+tfasulye|Taze fasulye|sebze|31,1.8,0.2,7,2.7||Beans, snap, green, raw
+salatalik|Salatalık|sebze|15,0.7,0.1,3.6,0.5|adet=120|Cucumber, with peel
+marul|Marul|sebze|17,1.2,0.3,3.3,2.1|adet=400|Lettuce, cos or romaine
+roka|Roka|sebze|25,2.6,0.7,3.6,1.6|demet=60|Arugula, raw
+semizotu|Semizotu|sebze|20,2,0.4,3.4,0|demet=350|Purslane, raw
+pancar|Pancar|sebze|43,1.6,0.2,9.6,2.8|adet=150|Beets, raw
+mantar|Mantar|sebze|22,3.1,0.3,3.3,1||Mushrooms, white
+maydanoz|Maydanoz|sebze|36,3,0.8,6.3,3.3|demet=50|Parsley, fresh
+dereotu|Dereotu|sebze|43,3.5,1.1,7,2.1|demet=40|Dill weed, fresh
+tnane|Taze nane|sebze|44,3.3,0.7,8.4,6.8|demet=40|Spearmint, fresh
+misir|Konserve mısır|sebze|79,2.4,0.5,19.4,2|su bardağı=160|Corn, sweet, canned
+yaprak|Asma yaprağı (salamura)|sebze|69,4.3,2,11.7,9.9|adet=4|Grape leaves, canned
+tursu|Kornişon turşu|temel|11,0.3,0.2,2.3,1.2|adet=20|Pickles, cucumber, sour
+zeytin|Siyah zeytin|temel|116,0.8,10.9,6,1.6|adet=5|Olives, ripe, canned
+limonsuyu|Limon suyu|meyve|22,0.3,0.2,6.9,0.3|adet limon=45;yemek kaşığı=15|Lemon juice, raw
+limonkabuk|Limon kabuğu|meyve|47,1.5,0.3,16,10.6|adet limon=6|Lemon peel, raw
+portakal|Portakal|meyve|46,0.7,0.2,11.5,2.4|adet=180|Oranges, raw
+elma|Elma|meyve|57,0.3,0.1,13.6,2.4|adet=180|Apples, raw, with skin
+muz|Muz|meyve|89,1.1,0.3,22.8,2.6|adet=120|Bananas, raw
+cilek|Çilek|meyve|32,0.7,0.3,7.7,2|adet=15|Strawberries, raw
+ayva|Ayva|meyve|57,0.4,0.1,15.3,1.9|adet=300|Quinces, raw
+nar|Nar tanesi|meyve|83,1.7,1.2,18.7,4|su bardağı=170|Pomegranates, raw
+visne|Vişne|meyve|50,1,0.3,12.2,1.6|su bardağı=150|Cherries, sour, raw
+nareksisi|Nar ekşisi|temel|270,0.5,0,67,0|yemek kaşığı=18|T
+sirke|Sirke|temel|19,0,0,0.3,0|yemek kaşığı=15|Vinegar, red wine
+mayonez|Mayonez|temel|680,1,75,0.6,0|yemek kaşığı=14|T
+ketcap|Ketçap|temel|101,1,0.1,27.4,0.3|yemek kaşığı=17|T
+yufka|Yufka|hamur|290,8,1.5,60,2.5|adet=180|T
+baklavayufka|Baklavalık yufka|hamur|299,7.1,6,52.6,1.9|yaprak=15|Phyllo dough
+milfoy|Milföy hamuru|hamur|551,7.3,38.1,45.1,1.5|adet=60|Puff pastry, frozen
+telkadayif|Taze tel kadayıf|hamur|300,8,1.5,63,2.5||T
+ekmekkadayifi|Ekmek kadayıfı (hazır)|hamur|290,9,1.5,60,2||T
+gullac|Güllaç yaprağı|hamur|360,3,0.5,86,1|yaprak=28|T
+kemalpasa|Kemalpaşa (hazır, kuru)|hamur|390,11,10,64,2|paket=250|T
+ekmek|Ekmek|hamur|272,10.8,2.4,51.9,2.2|dilim=30|Bread, french
+pide|Pide ekmeği|hamur|275,9.1,1.2,55.7,2.2|adet=250|Bread, pita, white
+lavas|Lavaş|hamur|275,9.1,1.2,55.7,2.2|adet=70|Bread, pita, white
+biskuvi|Petit-beurre bisküvi|hamur|440,7,12,76,2.5|paket=175|Cookies (T)
+bebebiskuvi|Bebe bisküvisi|hamur|430,8,11,75,2|paket=165|T
+kedidili|Kedi dili|hamur|363,10.6,9.1,59.7,1|adet=8|Cookies, ladyfingers
+maya|Kuru maya|temel|325,40.4,7.6,41.2,26.9|paket=10|Yeast, active dry
+kabartma|Kabartma tozu|temel|53,0,0,27.7,0.2|paket=10|Baking powder
+karbonat|Karbonat|temel|0,0,0,0,0|çay kaşığı=3|Baking soda
+vanilya|Vanilya|temel|390,0,0,98,0|paket=5|T
+jelatin|Toz jelatin|temel|335,85.6,0.1,0,0|paket=10|Gelatins, dry powder
+nane|Kuru nane|baharat|285,19.9,6,52,29.8|tatlı kaşığı=1|Spearmint, dried
+pulbiber|Pul biber|baharat|318,12,17.3,56.6,27.2|tatlı kaşığı=3|Pepper, red
+kirmizibiber|Tatlı toz biber|baharat|282,14.1,12.9,54,34.9|tatlı kaşığı=3|Paprika
+isot|İsot|baharat|318,12,17.3,56.6,27.2|yemek kaşığı=7|Pepper, red
+karabiber|Karabiber|baharat|251,10.4,3.3,64,25.3|çay kaşığı=2|Pepper, black
+kimyon|Kimyon|baharat|375,17.8,22.3,44.2,10.5|çay kaşığı=2|Cumin seed
+kekik|Kekik|baharat|276,9.1,7.4,63.9,37|çay kaşığı=1|Thyme, dried
+tarcin|Tarçın|baharat|247,4,1.2,80.6,53.1|çay kaşığı=2|Cinnamon, ground
+sumak|Sumak|baharat|310,5,14,60,30|tatlı kaşığı=3|T
+yenibahar|Yenibahar|baharat|263,6.1,8.7,72.1,21.6|çay kaşığı=2|Allspice, ground
+corekotu|Çörek otu|baharat|375,17.8,22.3,44.2,10.5|tatlı kaşığı=3|T
+mahlep|Mahlep|baharat|430,15,25,45,10|tatlı kaşığı=3|T
+safran|Safran|baharat|310,11.4,5.8,65.4,3.9|tutam=0.2|Saffron
+zencefil|Toz zencefil|baharat|335,9,4.2,71.6,14.1|çay kaşığı=2|Ginger, ground
+karanfil|Karanfil|baharat|274,6,13,65.5,33.9|adet=0.1|Cloves, ground
+defne|Defne yaprağı|baharat|313,7.6,8.4,75,26.3|adet=0.2|Bay leaf
+salep|Toz salep|baharat|360,2,0.5,87,5|tatlı kaşığı=4|T
+kahve|Hazır kahve|temel|353,12.2,0.5,75.4,0|tatlı kaşığı=2|Coffee, instant
+gulsuyu|Gül suyu|temel|0,0,0,0,0|yemek kaşığı=15|T
+tuz|Tuz|temel|0,0,0,0,0|tatlı kaşığı=6;çay kaşığı=3|—
+su|Su|yok|0,0,0,0,0|su bardağı=200;litre=1000|—
+etsuyu|Et/tavuk suyu|temel|15,1.6,0.5,1,0|su bardağı=200;litre=1000|Soup, stock (seyreltik)
+kvartpekmez|Meyan/şerbet baharatı|baharat|250,4,1,80,50|tatlı kaşığı=3|T
+burgerekmek|Hamburger ekmeği|hamur|279,9.8,3.9,50.1,1.8|adet=60|Rolls, hamburger or hotdog, plain
+sandvicekmek|Sandviç ekmeği|hamur|279,9.8,3.9,50.1,1.8|adet=60|Rolls, hamburger or hotdog, plain
+tostekmek|Tost ekmeği|hamur|266,8.9,3.3,49.4,2.7|dilim=28|Bread, white
+tortilla|Tortilla lavaşı|hamur|312,8.2,8,51.6,3.5|adet=60|Tortillas, flour
+taco|Taco kabuğu|hamur|476,6.9,21.8,62.5,6|adet=13|Taco shells
+mozzarella|Mozzarella peyniri|süt|300,22.2,22.4,2.2,0|su bardağı rendesi=90|Cheese, mozzarella, whole milk
+parmesan|Parmesan peyniri|süt|431,38.5,28.6,4.1,0|yemek kaşığı=5|Cheese, parmesan, grated
+cheddar|Cheddar dilimi|süt|403,22.9,33.3,3.4,0|dilim=20|Cheese, cheddar
+hardal|Hardal|temel|60,3.7,3.3,5.8,4|tatlı kaşığı=5|Mustard, prepared, yellow
+barbeku|Barbekü sos|temel|172,0.8,0.6,40.8,0.9|yemek kaşığı=17|Sauce, barbecue
+soya|Soya sosu|temel|53,8.1,0.6,4.9,0.8|yemek kaşığı=16|Soy sauce, shoyu
+noodle|Noodle (kuru)|bakliyat|384,14.2,4.4,71.3,3.3|paket=250|Noodles, egg, dry
+spagetti|Spagetti|bakliyat|371,13,1.5,74.7,3.2|paket=500|Pasta, dry, enriched
+lazanya|Lazanya yaprağı|bakliyat|371,13,1.5,74.7,3.2|adet=18|Pasta, dry, enriched
+kori|Köri|baharat|325,14.3,14,55.8,53.2|tatlı kaşığı=4|Spices, curry powder
+avokado|Avokado|sebze|160,2,14.7,8.5,6.7|adet=150|Avocados, raw
+tonbalik|Konserve ton balığı|et|116,25.5,0.8,0,0|kutu=120|Fish, tuna, light, canned in water
+hindi|Dilim hindi füme|et|104,17.1,1.7,4.2,0.5|dilim=20|T
+feslegen|Taze fesleğen|sebze|23,3.2,0.6,2.7,1.6|demet=30|Basil, fresh
+misirgevregi|Mısır gevreği|temel|357,7.5,0.4,84.1,3.3|su bardağı=28|Cereals, corn flakes
+damlacikolata|Damla çikolata|temel|480,4.2,30,63.9,5.9|su bardağı=170|Chocolate, semisweet
+espresso|Demlenmiş koyu kahve|temel|2,0.1,0,0.3,0|çay bardağı=100|Coffee, brewed

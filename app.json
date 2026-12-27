@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Eat App",
+    "slug": "eat-app",
+    "scheme": "eatapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFF5EA",
+    "ios": {
+      "bundleIdentifier": "com.tahaugurlu.eatapp",
+      "appleTeamId": "7262W485P8",
+      "supportsTablet": true,
+      "infoPlist": { "CADisableMinimumFrameDurationOnPhone": true, "ITSAppUsesNonExemptEncryption": false, "CFBundleDevelopmentRegion": "tr", "CFBundleLocalizations": ["tr"] }
+    },
+    "android": {
+      "package": "com.tahaugurlu.eatapp",
+      "adaptiveIcon": { "backgroundColor": "#F58455", "foregroundImage": "./assets/android-icon-foreground.png", "monochromeImage": "./assets/android-icon-monochrome.png" }
+    },
+    "web": { "favicon": "./assets/favicon.png", "output": "single", "bundler": "metro", "lang": "tr", "name": "Eat App" },
+    "experiments": { "baseUrl": "/eat-app" },
+    "plugins": [
+      "expo-router", "expo-image", "expo-font",
+      ["expo-splash-screen", { "image": "./assets/splash-icon.png", "imageWidth": 220, "backgroundColor": "#F58455" }],
+      ["expo-notifications", { "color": "#F4794B" }],
+      ["expo-image-picker", { "photosPermission": "Tariflerine, profiline ve sohbete fotoğraf ekleyebilmen için.", "cameraPermission": "Yemeklerinin fotoğrafını çekebilmen için.", "microphonePermission": false }]
+    ]
+  }
+}

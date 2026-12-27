@@ -1,0 +1,322 @@
+@margarita|4|25|15|dunya,etsiz|İnce hamur, domates, bol peynir. Sadesi güzel.
+un=350,maya=7,seker=5,tuz=8,zeytinyagi=30,su=220,domates=300,sarimsak=5,mozzarella=250,feslegen=10
+>Un, maya, şeker, tuz ve ılık suyu yoğur. Üstünü örtüp dinlendir. [45]
+>Domatesi rendele, sarımsak ve zeytinyağıyla koyulaşana kadar pişir. [10]
+>Hamuru ikiye böl, ince aç, tepsiye al. Üstüne sosu sür, mozzarellayı serp.
+>250 derece fırında kenarları kızarana kadar pişir. [12]
+>Fesleğeni üstüne serp, dilimleyip sıcak servis et.
+@karisik-pizza|4|25|15|dunya|Sucuk, sosis, mantar, biber. Herkese bir dilim.
+un=350,maya=7,seker=5,tuz=8,zeytinyagi=30,su=220,salca=30,ketcap=30,kasar=200,sucuk=80,sosis=80,mantar=100,ybiber=60,misir=60,zeytin=40,kekik=1
+>Un, maya, şeker, tuz, zeytinyağı ve ılık suyu yoğur. Üstünü örtüp dinlendir. [45]
+>Salça, ketçap ve kekiği az suyla karıştır.
+>Sucuk, sosis, mantar ve biberi ince doğra.
+>Hamuru aç, üstüne sosu sür. Kaşarı serp, malzemeleri diz.
+>220 derece fırında peynir kabarıp kızarana kadar pişir. [15]
+@tavuklu-pizza|4|30|20|dunya|Barbekü soslu tavuk ve eriyen peynir.
+un=350,maya=7,seker=5,tuz=8,zeytinyagi=30,su=220,tavukgogsu=250,barbeku=70,mozzarella=200,sogan=80,kbiber=80,misir=60
+>Un, maya, şeker, tuz, zeytinyağı ve ılık suyu yoğur. Üstünü örtüp dinlendir. [45]
+>Tavuğu kuşbaşı doğra, tavada suyunu çekene kadar kavur. Barbekü sosun yarısını ekle. [8]
+>Hamuru aç, kalan sosu üstüne sür. Peyniri, tavuğu, halka soğanı, biberi ve mısırı diz.
+>230 derece fırında altı kızarana kadar pişir. [14]
+@tava-pizza|3|10|12|dunya,kolay|Fırın yok, mayalanma yok. On dakikada pizza.
+un=200,yogurt=150,kabartma=5,tuz=4,ketcap=40,kasar=120,sucuk=60,ybiber=40,zeytin=30,siviyag=10
+>Un, yoğurt, kabartma tozu ve tuzu yoğur. Ele yapışmayan yumuşak bir hamur olsun.
+>Sucuğu ve biberi ince doğra.
+>Tavayı yağla, hamuru elinle yay. Kısık ateşte altını pişir. [4]
+>Hamuru çevir, üstüne ketçap sür, kaşarı ve malzemeleri diz.
+>Kapağını kapat, peynir eriyene kadar kısık ateşte pişir. [7]
+@hamburger|4|15|10|dunya|Dışarıdaki gibi sulu köfte, kızarmış ekmek.
+kiyma=500,tuz=6,karabiber=2,burgerekmek=240,marul=60,domates=120,sogan=60,tursu=60,ketcap=50,mayonez=40,tereyag=10
+>Kıymayı fazla yoğurmadan dörde böl, avucunda bastırıp ekmekten biraz geniş köfteler yap.
+>Domatesi ve soğanı halka halka doğra, marulu yıka.
+>Tavayı iyice kızdır. Köftelerin üstüne tuz ve karabiber serp, her yüzünü pişir. [7]
+>Ekmekleri tereyağlı tavada kızart.
+>Ekmeğe mayonez sür. Marul, köfte, domates, soğan ve turşuyu diz, ketçapla servis et.
+@cheeseburger|4|15|10|dunya|Köftenin üstünde eriyen çifte peynir.
+kiyma=500,tuz=6,karabiber=2,burgerekmek=240,cheddar=160,sogan=120,tursu=60,mayonez=50,ketcap=30,hardal=15,siviyag=10
+>Mayonez, ketçap ve hardalı karıştır, burger sosu hazır.
+>Soğanı ince doğra, yağda karamel rengi alana kadar kavur. [10]
+>Kıymayı dörde böl, köfte yap. Kızgın tavada bir yüzünü pişir. [4]
+>Köfteyi çevir, üstüne iki dilim cheddar koy. Kapağını kapat, peyniri erit. [3]
+>Ekmeğe sosu sür. Köfteyi, soğanı ve turşuyu diz, servis et.
+@tavuk-burger|4|25|15|dunya|Dışı çıtır çıtır, içi yumuşacık.
+tavukgogsu=500,sut=100,yumurta=50,un=80,misirgevregi=80,kirmizibiber=3,tuz=7,karabiber=1,siviyag=50,burgerekmek=240,marul=80,tursu=60,mayonez=60
+>Tavuğu dört ince fileto olacak şekilde kes. Süt, tuz ve karabiberle dolapta beklet. [30]
+>Mısır gevreğini iri iri ez, toz biberle karıştır.
+>Tavukları sırayla una, çırpılmış yumurtaya ve gevreğe bula.
+>Kızgın yağda iki yüzünü de altın rengi olana kadar kızart. [10]
+>Ekmeğe mayonez sür. Marul, tavuk ve turşuyu diz, servis et.
+@sosisli|4|5|10|dunya,kolay|Maç akşamlarının en hızlısı.
+sosis=320,sandvicekmek=240,sogan=80,tursu=80,hardal=20,ketcap=60,mayonez=40,siviyag=5
+>Sosisleri kaynar suda haşla. [5]
+>Tavada az yağla çevirerek hafifçe kızart. [4]
+>Soğanı ve turşuyu ince doğra.
+>Ekmekleri ısıt, arasını aç. Sosis, soğan ve turşuyu doldur, sosları üstüne gezdir.
+@citir-tavuk|4|20|25|dunya|Kova kova yenen, baharatlı çıtır tavuk.
+tavuk=1000,yogurt=150,un=150,nisasta=40,kirmizibiber=6,sarimsak=8,kekik=2,karabiber=2,tuz=10,siviyag=70
+>Tavuğu yoğurt, ezilmiş sarımsak ve tuzla harmanla. Dolapta beklet. [60]
+>Un, nişasta, toz biber, kekik ve karabiberi karıştır.
+>Tavukları una bastırarak bula. Birkaç damla su serpip bir daha una bula, kabuğu pul pul olsun.
+>Orta ateşte, kızgın yağda her yanını kızart. İçi de pişsin. [20]
+>Tel ızgara üstünde yağını süz, sıcak servis et.
+@nugget|4|20|12|dunya|Çocukların gözdesi, içinde ne olduğunu biliyorsun.
+tavukgogsu=500,sogan=50,galeta=100,un=50,yumurta=100,kirmizibiber=2,tuz=6,karabiber=1,siviyag=45
+>Tavuk, soğan, tuz ve karabiberi rondodan çek.
+>Harçtan ceviz kadar parçalar al, avucunda bastırıp şekil ver.
+>Sırayla una, çırpılmış yumurtaya ve toz biberli galeta ununa bula.
+>Kızgın yağda iki yüzünü altın rengi olana kadar kızart. [8]
+@kanat|4|10|40|dunya|Parmakları yalatan, yapış yapış sos.
+tavuk=1000,barbeku=80,soya=30,bal=30,sarimsak=8,kirmizibiber=4,zeytinyagi=15,tuz=5
+>Barbekü sos, soya sosu, bal, ezilmiş sarımsak, toz biber ve yağı karıştır.
+>Kanatları sosun yarısıyla harmanla, dolapta beklet. [30]
+>Tepsiye diz, 200 derece fırında pişir. [30]
+>Kalan sosu üstüne sür, kızarana kadar biraz daha fırında tut. [10]
+@sinitzel|4|15|12|dunya|Tabaktan taşan, incecik ve çıtır.
+tavukgogsu=600,un=60,yumurta=100,galeta=120,tuz=6,karabiber=1,siviyag=50,limonsuyu=20
+>Tavukları streç arasında döverek incelt. Üstüne tuz ve karabiber serp.
+>Sırayla una, çırpılmış yumurtaya ve galeta ununa bula.
+>Kızgın yağda iki yüzünü de altın rengi olana kadar kızart. [8]
+>Fazla yağını süz, limon dilimleriyle servis et.
+@tavuk-durum|4|15|15|dunya,kolay|Dönerci tadında, evde dürüm.
+tavukbut=600,yogurt=60,salca=15,kekik=2,kirmizibiber=3,tuz=7,siviyag=20,lavas=320,marul=80,domates=150,sogan=60,tursu=60
+>Tavuğu ince ince doğra. Yoğurt, salça, baharat ve tuzla harmanla, beklet. [20]
+>Kızgın tavada yağla, kenarları kızarana kadar kavur. [12]
+>Domatesi, soğanı, marulu ve turşuyu ince doğra.
+>Lavaşı ısıt, malzemeyi ortasına koyup sıkıca sar.
+>Dürümü kuru tavada iki yanından hafifçe kızart. [2]
+@et-durum|4|15|15|dunya|Biberli soğanlı et, sıcacık lavaş.
+dana=500,sogan=150,ybiber=100,domates=200,siviyag=25,kekik=2,pulbiber=2,tuz=6,lavas=320,maydanoz=15,sumak=3
+>Eti incecik doğra. Soğanı ve biberi jülyen kes.
+>Eti çok kızgın tavada yağla, suyunu salmadan kavur. [6]
+>Soğan, biber ve baharatı ekle, sebzeler diri kalacak kadar çevir. [5]
+>Domatesi dilimle, maydanozu sumakla harmanla.
+>Lavaşa malzemeyi koy, sıkıca sar ve servis et.
+@fajita|4|15|12|dunya|Cızırdayan tavada renk renk biber.
+tavukgogsu=500,kbiber=150,ybiber=100,sogan=120,misir=60,soya=20,kimyon=2,kirmizibiber=3,siviyag=25,tuz=4,limonsuyu=15,tortilla=240,yogurt=120
+>Tavuğu ve sebzeleri parmak kalınlığında doğra.
+>Tavuğu soya sosu, kimyon, toz biber ve limonla harmanla.
+>Kızgın tavada tavuğu yağla kavur. [6]
+>Sebzeleri ekle, diri kalacak kadar yüksek ateşte çevir. [5]
+>Isıtılmış tortilla ve yoğurtla servis et.
+@taco|4|15|12|dunya|Çıtır kabuk, baharatlı kıyma, bol yeşillik.
+kiyma=400,sogan=80,salca=20,kimyon=3,kirmizibiber=3,pulbiber=1,tuz=5,siviyag=10,taco=104,marul=80,domates=150,cheddar=80,yogurt=80
+>Soğanı ince doğra, yağda pembeleşene kadar kavur.
+>Kıymayı ekle, suyunu çekene kadar kavur. Salça ve baharatı karıştır. [10]
+>Marulu ve domatesi ince ince doğra, peyniri rendele.
+>Taco kabuklarını fırında ısıt. [3]
+>Kabuklara kıyma, marul, domates ve peyniri doldur, yoğurtla servis et.
+@burrito|4|20|25|dunya|Pilavı, eti, fasulyesi tek lokmada.
+kiyma=350,pirinc=120,hfasulye=150,misir=80,sogan=80,salca=20,kimyon=3,kirmizibiber=3,tuz=6,siviyag=15,tortilla=280,kasar=80,marul=60
+>Pirinci yıka, tuzlu suda yumuşayana kadar haşla, süz. [12]
+>Soğanı doğra, kıymayla birlikte yağda kavur. Salça ve baharatı ekle. [10]
+>Fasulyeyi ve mısırı kat, birlikte ısıt. [3]
+>Tortillaya pilav, kıymalı harç, marul ve kaşarı koy. Kenarlarını içe katla, sıkıca sar.
+>Kuru tavada her yanını hafifçe kızart. [4]
+@quesadilla|3|10|10|dunya,kolay|Uzayan peynir, on dakikalık iş.
+tortilla=240,kasar=180,tavukgogsu=200,misir=60,kbiber=60,siviyag=10,kirmizibiber=2,tuz=3
+>Tavuğu ve biberi küçük küçük doğra. Yağ, tuz ve toz biberle kavur. [7]
+>Tortillanın yarısına kaşar, tavuk ve mısırı yay, üstüne katla.
+>Kuru tavada peynir eriyene, dışı kızarana kadar iki yüzünü pişir. [5]
+>Üçgen dilimle, sıcak servis et.
+@kori-tavuk|4|10|20|dunya,kolay|Sapsarı, kremalı. Yanına pilav şart.
+tavukgogsu=600,sogan=110,sarimsak=5,krema=200,kori=8,tuz=6,siviyag=15,su=100
+>Tavuğu kuşbaşı doğra. Soğanı ve sarımsağı ince kıy.
+>Tavuğu yağda suyunu çekene kadar kavur. Soğanı ekle, çevir. [8]
+>Köriyi serp, kokusu çıkana kadar karıştır.
+>Krema ve suyu dök, kısık ateşte koyulaşana kadar pişir. [8]
+@kremali-tavuk|4|10|20|dunya,kolay|Ekmek banmadan durulmaz.
+tavukgogsu=600,mantar=300,krema=200,sarimsak=8,tereyag=20,tuz=6,karabiber=2,maydanoz=10,su=50
+>Tavuğu şerit şerit, mantarı dilim dilim doğra.
+>Tavuğu tereyağında rengi dönene kadar kavur. [6]
+>Mantarı ve sarımsağı ekle, mantar suyunu çekene kadar pişir. [7]
+>Kremayı ve suyu dök, tuz ve karabiberle koyulaştır. [6]
+>Üstüne maydanoz serp, servis et.
+@tatli-eksi|4|15|15|dunya|Çin lokantasının klasiği, evde.
+tavukgogsu=500,nisasta=50,yumurta=50,siviyag=40,kbiber=100,ybiber=60,sogan=80,ketcap=80,sirke=30,seker=30,soya=20,su=80
+>Tavuğu kuşbaşı doğra. Yumurtaya, sonra nişastaya bula.
+>Kızgın yağda çıtır olana kadar kızart, süz. [8]
+>Ketçap, sirke, şeker, soya sosu ve suyu karıştır.
+>Doğradığın sebzeleri yüksek ateşte çevir, sosu dök ve koyulaştır. [4]
+>Tavukları sosa at, bir kez harmanlayıp hemen servis et.
+@stroganof|4|15|20|dunya|İncecik et, mantar ve yumuşacık sos.
+dana=500,mantar=250,sogan=110,krema=150,hardal=10,un=8,tereyag=25,su=150,tuz=6,karabiber=2
+>Eti ince şeritler hâlinde, mantarı ve soğanı dilim dilim doğra.
+>Eti kızgın tavada tereyağıyla mühürle, tabağa al. [4]
+>Aynı tavada soğanı ve mantarı kavur, unu serp. [7]
+>Su, hardal ve kremayı ekle, karıştırarak koyulaştır. [5]
+>Eti geri kat, tuz ve karabiberle birkaç dakika pişir. [3]
+@bonfile|4|10|15|dunya|Özel gün tabağı, restoran işi.
+dana=700,mantar=250,krema=150,sarimsak=6,tereyag=30,zeytinyagi=15,tuz=7,karabiber=3,kekik=1
+>Etleri pişirmeden önce oda sıcaklığında beklet. [30]
+>Kızgın tavada zeytinyağıyla iki yüzünü mühürle, istediğin kadar pişir. [8]
+>Etleri tabağa al, üstünü örtüp dinlendir. [5]
+>Aynı tavada tereyağı, mantar ve sarımsağı kavur. Kremayı ekle, koyulaştır. [7]
+>Sosu etin üstüne dök, kekik serpip servis et.
+@fish-chips|4|20|25|dunya|Çıtır balık, altın gibi patates.
+levrek=600,patates=800,un=120,nisasta=30,kabartma=5,su=170,tuz=8,siviyag=70,limonsuyu=20
+>Patatesi parmak parmak doğra. Yıka, iyice kurula.
+>Un, nişasta, kabartma tozu, tuz ve soğuk suyu çırp. Koyu bir bulamaç olsun.
+>Patatesleri kızgın yağda altın rengi olana kadar kızart, süz. [12]
+>Balık filetolarını bulamaca bula, kızgın yağda kızart. [8]
+>Limon dilimleriyle sıcak servis et.
+@bolonez|4|10|35|dunya|Herkesin sevdiği kıymalı makarna.
+spagetti=350,kiyma=350,domates=400,salca=20,sogan=110,havuc=60,sarimsak=6,zeytinyagi=25,kekik=1,tuz=8,karabiber=1,parmesan=30
+>Soğanı, havucu ve sarımsağı incecik doğra, zeytinyağında kavur. [5]
+>Kıymayı ekle, suyunu çekene kadar kavur. Salçayı kat. [8]
+>Rendelenmiş domatesi, tuzu ve baharatı ekle, kısık ateşte pişir. [20]
+>Spagettiyi bol tuzlu suda haşla, süz. [9]
+>Sosu makarnanın üstüne dök, parmesanla servis et.
+@alfredo|4|10|20|dunya|Kremalı, peynirli, ipek gibi.
+makarna=350,tavukgogsu=300,krema=250,tereyag=30,sarimsak=6,parmesan=60,tuz=7,karabiber=1,maydanoz=8
+>Makarnayı bol tuzlu suda haşla, suyundan yarım bardak ayır. [9]
+>Tavuğu ince doğra, tereyağının yarısıyla kavur. [8]
+>Kalan tereyağı ve sarımsağı çevir. Kremayı ekle, hafifçe kaynat. [3]
+>Parmesanı karıştırarak erit, makarnayı ve tavuğu kat. Koyu gelirse makarna suyu ekle.
+>Karabiber ve maydanoz serp, bekletmeden servis et.
+@arrabbiata|4|5|20|dunya,etsiz,kolay|Domatesli, sarımsaklı, hafif yakan.
+makarna=350,domates=500,sarimsak=10,zeytinyagi=35,pulbiber=3,tuz=8,feslegen=8,parmesan=25
+>Sarımsağı ince doğra, zeytinyağında pul biberle hafifçe kavur. [2]
+>Rendelenmiş domatesi ve tuzu ekle, koyulaşana kadar pişir. [15]
+>Makarnayı bol tuzlu suda haşla, süz. [10]
+>Makarnayı sosla harmanla. Fesleğen ve parmesan serp, servis et.
+@carbonara|4|10|15|dunya|Krema yok, sır yumurta sarısında.
+spagetti=350,yumurtasarisi=80,yumurta=50,parmesan=80,hindi=120,tereyag=15,karabiber=2,tuz=7
+>Yumurta sarıları, yumurta, parmesan ve karabiberi çırp.
+>Spagettiyi bol tuzlu suda haşla, suyundan bir bardak ayır. [9]
+>Füme eti küçük doğra, tereyağında kızart. [5]
+>Ocağı kapat. Makarnayı tavaya al, yumurtalı karışımı sıcak makarna suyuyla hızlıca karıştır.
+>Sos parlayınca hemen servis et.
+@lazanya|6|25|60|dunya|Kat kat kıyma, beşamel ve peynir.
+lazanya=220,kiyma=450,sogan=110,domates=400,salca=25,sarimsak=6,siviyag=15,tereyag=50,un=50,sut=700,kasar=150,tuz=9,karabiber=2
+>Soğanı ve sarımsağı doğra, kıymayla birlikte kavur. [8]
+>Domates, salça, tuz ve karabiberi ekle, koyulaşana kadar pişir. [12]
+>Tereyağında unu kavur. Sütü azar azar çırparak ekle, beşameli koyulaştır. [8]
+>Kaba sırayla beşamel, lazanya yaprağı ve kıymalı harcı kat kat diz. Üstüne kaşarı serp.
+>190 derece fırında üstü kızarana kadar pişir. [35]
+>Dilimlemeden önce dinlendir. [10]
+@ton-makarna|4|5|15|dunya,kolay|Dolapta bir şey yoksa bu var.
+makarna=350,tonbalik=240,misir=100,domates=200,sarimsak=5,zeytinyagi=30,maydanoz=10,limonsuyu=15,tuz=7
+>Makarnayı bol tuzlu suda haşla, süz. [10]
+>Domatesi küçük doğra, sarımsakla zeytinyağında çevir. [5]
+>Süzülmüş ton balığını ve mısırı ekle, ısıt. [3]
+>Makarnayı kat. Limon ve maydanozla harmanla, servis et.
+@mantarli-makarna|4|10|20|dunya,etsiz,kolay|Yumuşacık sos, yirmi dakikada.
+makarna=350,mantar=350,krema=200,sogan=80,sarimsak=6,tereyag=20,parmesan=30,tuz=7,karabiber=1
+>Makarnayı bol tuzlu suda haşla, süz. [10]
+>Mantarı dilim dilim, soğanı ve sarımsağı ince doğra.
+>Soğanı tereyağında çevir, mantarı ekleyip suyunu çekene kadar kavur. [8]
+>Kremayı ekle, koyulaştır. Makarna ve parmesanla karıştır. [4]
+@noodle|4|15|12|dunya|Wok ateşinde, soya soslu.
+noodle=250,tavukgogsu=350,havuc=80,kbiber=80,lahana=120,ysogan=40,sarimsak=6,zencefil=2,soya=60,siviyag=25,susam=5,seker=5
+>Noodle'ı kaynar suda yumuşat, süz. [4]
+>Tavuğu ve sebzeleri ince uzun doğra.
+>Tavuğu çok kızgın tavada yağla kavur. [6]
+>Sebzeleri ve sarımsağı ekle, diri kalacak kadar çevir. [3]
+>Noodle, soya sosu, zencefil ve şekeri kat. Hızlıca karıştır, susam serpip servis et. [2]
+@risotto|4|10|25|dunya,etsiz|Sabırla karıştırılan kremamsı pirinç.
+pirinc=300,mantar=300,sogan=80,tereyag=40,zeytinyagi=15,parmesan=60,etsuyu=1000,tuz=5,karabiber=1
+>Mantarı dilimle, zeytinyağında kavurup ayır. [7]
+>İnce doğranmış soğanı tereyağının yarısında çevir. Pirinci ekle, iki dakika kavur.
+>Sıcak et suyunu kepçe kepçe ekle. Her seferinde çekmesini bekleyerek karıştır. [18]
+>Mantarı kat. Ocağı kapat, parmesan ve kalan tereyağıyla karıştır.
+>Karabiber serp, bekletmeden servis et.
+@patates-kizartma|4|10|20|dunya,etsiz,kolay|Dışı çıtır, içi pamuk.
+patates=900,siviyag=60,tuz=5
+>Patatesi soy, parmak parmak doğra.
+>Soğuk suda nişastasını bırakması için beklet. [20]
+>İyice süz, bir bezle kurula.
+>Orta sıcak yağda yumuşayana kadar kızart, süz. [7]
+>Yağı iyice kızdır, bir daha altın rengi olana kadar kızart. Tuzunu serp. [4]
+@elma-dilim|4|10|40|dunya,etsiz,kolay|Kabuklu, baharatlı, fırında.
+patates=900,zeytinyagi=35,kirmizibiber=4,kekik=2,sarimsak=5,tuz=6,karabiber=1
+>Patatesi iyice yıka, kabuğuyla elma dilimi gibi doğra.
+>Yağ, ezilmiş sarımsak, baharat ve tuzla harmanla.
+>Tepsiye aralıklı diz, 210 derece fırında kızarana kadar pişir. [40]
+@sezar|4|15|12|dunya|Çıtır ekmek, ızgara tavuk, parmesan.
+marul=400,tavukgogsu=350,ekmek=90,parmesan=40,mayonez=50,yogurt=50,limonsuyu=20,sarimsak=3,hardal=5,zeytinyagi=20,tuz=4
+>Tavuğu tuzla, ızgara tavada iki yüzünü pişir. Dinlendirip dilimle. [12]
+>Ekmeği küp küp doğra, zeytinyağıyla tavada kızart. [5]
+>Mayonez, yoğurt, limon, hardal, ezilmiş sarımsak ve parmesanın yarısını çırp.
+>Marulu yıka, kurula, iri iri doğra. Sosla harmanla.
+>Tavuğu, ekmeği ve kalan parmesanı üstüne diz, servis et.
+@ton-salata|4|10|0|dunya,saglikli,kolay|Hafif, tok tutan, beş dakikalık.
+tonbalik=240,marul=250,domates=200,salatalik=150,misir=100,sogan=40,zeytin=40,zeytinyagi=25,limonsuyu=25,tuz=3
+>Marulu yıka, kurula ve doğra. Domatesi, salatalığı ve soğanı dilimle.
+>Ton balığını süz, iri parçalara ayır.
+>Hepsini kaseye al. Zeytinyağı, limon ve tuzu üstüne gezdir, servis et.
+@makarna-salata|6|10|10|dunya,etsiz,kolay|Piknik sepetinin vazgeçilmezi.
+makarna=250,yogurt=250,mayonez=60,misir=150,tursu=80,havuc=80,kbiber=60,dereotu=10,tuz=6
+>Makarnayı bol tuzlu suda haşla. Süz, soğut. [10]
+>Turşuyu, biberi ve dereotunu ince doğra, havucu rendele.
+>Yoğurt, mayonez ve tuzu çırp.
+>Makarnayı sebzeler ve sosla karıştır. Dolapta beklet. [30]
+@sogan-halkasi|4|15|12|dunya,etsiz|Burgerin en iyi arkadaşı.
+sogan=350,un=90,nisasta=20,kabartma=3,su=120,galeta=60,kirmizibiber=2,tuz=5,siviyag=45
+>Soğanı kalın halkalar hâlinde doğra, halkaları ayır.
+>Un, nişasta, kabartma tozu, tuz, toz biber ve soğuk suyu çırp.
+>Halkaları önce bulamaca, sonra galeta ununa bula.
+>Kızgın yağda altın rengi olana kadar kızart, süz. [8]
+@karisik-tost|2|5|6|dunya,kolay|Kaşarı uzayan, sucuğu cızırdayan.
+tostekmek=112,kasar=80,sucuk=50,domates=60,tereyag=10,ketcap=20
+>Sucuğu ve domatesi ince doğra.
+>Ekmeklerin arasına kaşar, sucuk ve domatesi diz.
+>Dışına tereyağı sür. Tost makinesinde ya da tavada bastırarak kızart. [6]
+>Ortadan kes, ketçapla servis et.
+@club|2|10|10|dunya|Üç kat ekmek, kat kat lezzet.
+tostekmek=168,tavukgogsu=150,hindi=60,yumurta=100,marul=40,domates=80,cheddar=40,mayonez=30,tuz=2
+>Tavuğu tuzla, ızgara tavada pişir ve ince dilimle. [8]
+>Yumurtaları tavada iki yüzünü çevirerek pişir. [3]
+>Ekmekleri kızart, bir yüzlerine mayonez sür.
+>Marul, tavuk ve domatesi diz, bir ekmek kapat. Üstüne füme et, peynir ve yumurtayı diz, son ekmeği kapat.
+>Üçgen üçgen kes, servis et.
+@fransiz-tost|2|5|8|dunya,etsiz,kolay|Bayat ekmeğin en tatlı hâli.
+tostekmek=112,yumurta=100,sut=100,seker=10,tarcin=1,vanilya=2,tereyag=15,bal=20,cilek=80
+>Yumurta, süt, şeker, tarçın ve vanilyayı çırp.
+>Ekmekleri karışıma batır, iki yüzünü de ıslat.
+>Tereyağında kısık ateşte iki yüzünü altın rengi olana kadar pişir. [6]
+>Üstüne bal gezdir, çileklerle servis et.
+@waffle|4|10|15|dunya|Meyvesi, çikolatası bol olsun.
+un=180,sut=220,yumurta=100,tereyag=50,seker=25,kabartma=6,vanilya=2,cikolata=60,muz=120,cilek=120
+>Yumurta ve şekeri çırp. Süt, eritilmiş tereyağı ve vanilyayı ekle.
+>Un ve kabartma tozunu ekle, pürüzsüz olana kadar karıştır. Hamuru dinlendir. [10]
+>Yağlanmış sıcak waffle makinesinde kızarana kadar pişir. [12]
+>Çikolatayı erit, üstüne sür. Dilimlenmiş meyvelerle servis et.
+@brownie|12|15|28|dunya|Üstü çatlak, içi ıslak.
+cikolata=200,tereyag=130,seker=180,yumurta=150,un=90,kakao=25,ceviz=80,vanilya=2,tuz=1
+>Çikolatayı ve tereyağını kısık ateşte erit, ılınsın.
+>Yumurta ve şekeri köpürene kadar çırp, çikolatayı ekle.
+>Un, kakao, vanilya ve tuzu ele, fazla karıştırmadan yedir. Cevizi kat.
+>Kağıt serili kaba dök, 170 derece fırında pişir. Ortası hafif nemli kalsın. [28]
+>Kesmeden önce tamamen soğut. [30]
+@sufle|4|10|10|dunya|Kaşığı daldır, çikolata aksın.
+cikolata=120,tereyag=70,yumurta=100,yumurtasarisi=34,seker=50,un=30,pudra=5
+>Çikolatayı ve tereyağını kısık ateşte erit, ılınsın.
+>Yumurtaları, sarıları ve şekeri köpürene kadar çırp.
+>Çikolatayı ekle, unu eleyerek yedir. Yağlanmış kaselere paylaştır.
+>200 derece fırında, ortası akışkan kalacak kadar pişir. [10]
+>Üstüne pudra şekeri ele, bekletmeden servis et.
+@cikolatali-kurabiye|14|15|12|dunya|Kenarı çıtır, ortası yumuşak.
+un=200,tereyag=115,seker=130,yumurta=50,damlacikolata=150,karbonat=3,vanilya=2,tuz=1
+>Yumuşak tereyağını ve şekeri çırp. Yumurta ve vanilyayı ekle.
+>Un, karbonat ve tuzu ekle, kısaca karıştır. Damla çikolatayı kat.
+>Hamuru dolapta dinlendir. [30]
+>Ceviz büyüklüğünde toplar yap, tepsiye aralıklı diz.
+>180 derece fırında kenarları renk alana kadar pişir. [12]
+@donut|10|30|15|dunya|Yumuşacık halka, parlak çikolata.
+un=400,sut=180,yumurta=50,seker=50,tereyag=40,maya=8,tuz=3,siviyag=50,cikolata=120,krema=50
+>Ilık süt, maya ve şekeri karıştır. Un, yumurta, tereyağı ve tuzu ekleyip yumuşak bir hamur yoğur.
+>Hamuru üstü örtülü mayalandır. [60]
+>Parmak kalınlığında aç, halka halka kes. Tepside dinlendir. [20]
+>Kısık ateşte, orta sıcak yağda iki yüzünü kızart, süz. [8]
+>Kremayla çikolatayı erit, donutların üstünü sosa batır.
+@churros|6|10|15|dunya|Tarçın şekerli, çikolata soslu.
+un=150,su=250,tereyag=50,yumurta=50,seker=50,tarcin=3,tuz=1,siviyag=40,cikolata=80,krema=60
+>Su, tereyağı ve tuzu kaynat. Unu bir kerede ekle, hamur toparlanana kadar karıştır. [4]
+>Hamur ılınınca yumurtayı ekle, karıştır ve yıldız uçlu torbaya doldur.
+>Kızgın yağa parmak boyunda sık, altın rengi olana kadar kızart. [8]
+>Şekerle tarçını karıştır, sıcak churrosları bula.
+>Kremayı ısıt, çikolatayı erit, sosuyla servis et.
+@milkshake|2|5|0|dunya,etsiz,kolay|Buz gibi, köpük köpük.
+sut=300,dondurma=150,kakao=6,cikolata=15
+>Süt, dondurma ve kakaoyu blenderdan geçir, köpürt.
+>Bardaklara dök, üstüne rendelenmiş çikolata serp, servis et.

@@ -1,0 +1,250 @@
+mercimek|corba|Mercimek Çorbası|mercimek çorbası|turkish lentil soup
+ezogelin|corba|Ezogelin Çorbası|ezogelin|ezogelin soup
+yayla|corba|Yayla Çorbası|yayla çorbası|turkish yogurt soup
+tarhana|corba|Tarhana Çorbası|tarhana çorbası|tarhana soup
+domates-c|corba|Domates Çorbası|domates çorbası|tomato soup bowl
+tavuk-c|corba|Tavuk Çorbası|tavuk çorbası|chicken noodle soup bowl
+iskembe|corba|İşkembe Çorbası|işkembe çorbası|tripe soup turkish
+kelle|corba|Kelle Paça|kelle paça|paça soup
+mantar-c|corba|Mantar Çorbası|mantar çorbası|cream of mushroom soup
+brokoli-c|corba|Brokoli Çorbası|brokoli çorbası|broccoli soup
+sehriye|corba|Şehriye Çorbası|şehriye çorbası|vermicelli soup tomato
+dugun|corba|Düğün Çorbası|düğün çorbası|wedding soup turkish
+kabak-c|corba|Balkabağı Çorbası|balkabağı çorbası|pumpkin soup bowl
+balik-c|corba|Balık Çorbası|balık çorbası|fish soup bowl
+ispanak-c|corba|Ispanak Çorbası|ıspanak çorbası|spinach soup
+lebeniye|corba|Lebeniye|lebeniye|lebeniye soup
+karnabahar-c|corba|Karnabahar Çorbası|karnabahar çorbası|cauliflower soup
+havuc-c|corba|Havuç Çorbası|havuç çorbası|carrot soup
+karalahana|corba|Karalahana Çorbası|karalahana çorbası|black cabbage soup
+karniyarik|ana|Karnıyarık|karnıyarık|karniyarik
+imambayildi|ana|İmambayıldı|imambayıldı|imam bayildi
+musakka|ana|Patlıcan Musakka|patlıcan musakka|turkish moussaka
+hunkar|ana|Hünkar Beğendi|hünkar beğendi|hunkar begendi
+kuru-fasulye|ana|Kuru Fasulye|kuru fasulye|kuru fasulye beans
+nohut|ana|Etli Nohut|nohut yemeği|chickpea stew
+taze-fasulye|ana|Zeytinyağlı Taze Fasulye|taze fasulye|green beans tomato olive oil
+barbunya|ana|Barbunya Pilaki|barbunya pilaki|borlotti beans stew
+izmir-kofte|ana|İzmir Köfte|izmir köfte|izmir kofte
+kofte|ana|Izgara Köfte|ızgara köfte|turkish kofte grilled
+dalyan-kofte|ana|Dalyan Köfte|dalyan köfte|meatloaf egg
+eksili-kofte|ana|Ekşili Köfte|ekşili köfte|terbiyeli kofte
+kadinbudu|ana|Kadınbudu Köfte|kadınbudu köfte|kadinbudu kofte
+sulu-kofte|ana|Sulu Köfte|sulu köfte|meatball stew potato
+icli-kofte|ana|İçli Köfte|içli köfte|icli kofte kibbeh
+manti|ana|Mantı|mantı kayseri|manti turkish
+yaprak-sarma|ana|Yaprak Sarma|yaprak sarma|stuffed vine leaves
+biber-dolma|ana|Biber Dolması|biber dolması|stuffed peppers rice
+kabak-dolma|ana|Kabak Dolması|kabak dolması|stuffed zucchini
+lahana-sarma|ana|Lahana Sarması|lahana sarması|cabbage rolls
+patlican-dolma|ana|Patlıcan Dolması|patlıcan dolması|stuffed eggplant dolma
+tas-kebabi|ana|Tas Kebabı|tas kebabı|tas kebab
+orman-kebabi|ana|Orman Kebabı|orman kebabı|beef stew peas carrots
+guvec|ana|Etli Güveç|güveç|turkish guvec casserole
+adana|ana|Adana Kebap|adana kebap|adana kebab
+urfa|ana|Urfa Kebap|urfa kebap|urfa kebab
+iskender|ana|İskender Kebap|iskender kebap|iskender kebab
+sis|ana|Kuzu Şiş|şiş kebap|shish kebab
+tavuk-sis|ana|Tavuk Şiş|tavuk şiş|chicken shish
+ali-nazik|ana|Ali Nazik|ali nazik kebabı|ali nazik
+cokertme|ana|Çökertme Kebabı|çökertme kebabı|cokertme kebab
+beyti|ana|Beyti Sarma|beyti kebap|beyti kebab
+patlican-kebap|ana|Patlıcanlı Kebap|patlıcan kebabı|eggplant kebab
+tavuk-sote|ana|Tavuk Sote|tavuk sote|chicken saute peppers
+et-sote|ana|Et Sote|et sote|saç kavurma
+firin-tavuk|ana|Fırında Patatesli Tavuk|fırında tavuk patates|roast chicken potatoes
+kavurma|ana|Et Kavurma|et kavurma|kavurma meat
+kuzu-tandir|ana|Kuzu Tandır|kuzu tandır|lamb tandir
+kuzu-incik|ana|Kuzu İncik|kuzu incik|lamb shank
+hamsi|ana|Hamsi Tava|hamsi tava|fried anchovies
+levrek|ana|Fırında Levrek|levrek fırın|baked sea bass
+somon|ana|Fırında Somon|somon ızgara|baked salmon vegetables
+balik-ekmek|ana|Balık Ekmek|balık ekmek|balik ekmek
+ispanak|ana|Ispanak Yemeği|ıspanak yemeği|spinach stew yogurt
+bezelye|ana|Bezelye Yemeği|bezelye yemeği|pea stew
+pirasa|ana|Zeytinyağlı Pırasa|zeytinyağlı pırasa|leeks olive oil
+kereviz|ana|Zeytinyağlı Kereviz|zeytinyağlı kereviz|celeriac olive oil
+enginar|ana|Zeytinyağlı Enginar|zeytinyağlı enginar|artichoke olive oil turkish
+bamya|ana|Bamya|bamya yemeği|okra stew
+turlu|ana|Türlü|türlü yemeği|turkish vegetable stew
+karnabahar|ana|Fırında Karnabahar|fırında karnabahar|roasted cauliflower
+menemen|kahvalti|Menemen|menemen|menemen eggs
+kabak-mucver|ana|Mücver|mücver|zucchini fritters
+patates-yemek|ana|Etli Patates|patates yemeği|potato stew beef
+patates-oturtma|ana|Patates Oturtma|patates oturtma|potato moussaka
+papaz|ana|Papaz Yahnisi|yahni|beef onion stew
+cag|ana|Cağ Kebabı|cağ kebabı|cag kebab
+doner|ana|Ev Usulü Döner|döner porsiyon|doner plate
+kagit-kebabi|ana|Kağıt Kebabı|kağıt kebabı|meat baked in paper
+perde-pilavi|pilav|Perde Pilavı|perde pilavı|perde pilavi
+hamsili-pilav|pilav|Hamsili Pilav|hamsili pilav|hamsi pilav
+pirinc|pilav|Şehriyeli Pirinç Pilavı|pirinç pilavı|turkish rice pilaf
+bulgur|pilav|Bulgur Pilavı|bulgur pilavı|bulgur pilaf
+ic-pilav|pilav|İç Pilav|iç pilav|pilaf currants pine nuts
+nohutlu|pilav|Nohutlu Pilav|nohutlu pilav|chickpea rice pilaf
+tavuklu-pilav|pilav|Tavuklu Pilav|tavuklu pilav|chicken rice turkish
+ozbek|pilav|Özbek Pilavı|özbek pilavı|plov
+meyhane|pilav|Meyhane Pilavı|meyhane pilavı|bulgur tomato pepper pilaf
+firik|pilav|Firik Pilavı|firik pilavı|freekeh pilaf
+eriste|pilav|Erişte|erişte|turkish noodles walnut
+firin-makarna|pilav|Fırın Makarna|fırın makarna|baked macaroni bechamel
+salcali-makarna|pilav|Domates Soslu Makarna|domates soslu makarna|spaghetti tomato sauce
+kiymali-makarna|pilav|Kıymalı Makarna|kıymalı makarna|spaghetti bolognese
+patates-pure|pilav|Patates Püresi|patates püresi|mashed potatoes
+firin-patates|pilav|Fırın Patates|fırında patates|roasted potatoes
+kumpir|pilav|Kumpir|kumpir|kumpir
+coban|salata|Çoban Salata|çoban salatası|shepherd salad
+gavurdagi|salata|Gavurdağı Salatası|gavurdağı salatası|gavurdagi salad
+kisir|salata|Kısır|kısır salata|kisir bulgur salad
+piyaz|salata|Piyaz|piyaz|piyaz bean salad
+mevsim|salata|Mevsim Salata|mevsim salata|green salad bowl
+patates-salata|salata|Patates Salatası|patates salatası|potato salad parsley
+rus|salata|Rus Salatası|rus salatası|olivier salad
+yesil-mercimek-s|salata|Yeşil Mercimek Salatası|yeşil mercimek salatası|lentil salad
+roka|salata|Roka Salatası|roka salatası|arugula salad
+nohut-s|salata|Nohut Salatası|nohut salatası|chickpea salad
+semizotu|salata|Yoğurtlu Semizotu|semizotu salatası|purslane yogurt
+cacik|salata|Cacık|cacık|cacik
+haydari|salata|Haydari|haydari|haydari meze
+havuc-tarator|salata|Havuç Tarator|havuç tarator|carrot yogurt salad
+patlican-salata|salata|Közlenmiş Patlıcan Salatası|patlıcan salatası|roasted eggplant salad
+babagannus|salata|Babagannuş|babagannuş|baba ganoush
+humus|salata|Humus|humus|hummus plate
+acili-ezme|salata|Acılı Ezme|acılı ezme|acili ezme
+muhammara|salata|Muhammara|muhammara|muhammara
+saksuka|salata|Şakşuka|şakşuka meze|saksuka turkish
+fava|salata|Fava|fava meze|fava bean puree
+cig-kofte|salata|Çiğ Köfte|çiğ köfte|cig kofte
+pancar|salata|Pancar Salatası|pancar salatası|beet salad
+lahana-s|salata|Lahana Salatası|kırmızı lahana salatası|red cabbage salad
+tavuklu-s|salata|Tavuklu Salata|tavuklu salata|grilled chicken salad
+mercimek-kofte|salata|Mercimek Köftesi|mercimek köftesi|mercimek kofte
+su-boregi|hamur|Su Böreği|su böreği|su boregi
+kol-boregi|hamur|Kol Böreği|kol böreği|kol borek
+sigara-boregi|hamur|Sigara Böreği|sigara böreği|sigara boregi
+ispanakli-borek|hamur|Ispanaklı Börek|ıspanaklı börek|spinach borek
+gozleme|hamur|Gözleme|gözleme|gozleme
+lahmacun|hamur|Lahmacun|lahmacun|lahmacun
+pide|hamur|Kıymalı Pide|kıymalı pide|turkish pide
+kasarli-pide|hamur|Kaşarlı Pide|kaşarlı pide|cheese pide
+pogaca|hamur|Poğaça|poğaça|pogaca
+simit|hamur|Simit|simit|simit bread
+acma|hamur|Açma|açma simit|acma bread
+cig-borek|hamur|Çiğ Börek|çiğ börek|cig borek
+pisi|hamur|Pişi|pişi hamur|fried dough turkish
+ramazan-pidesi|hamur|Ramazan Pidesi|ramazan pidesi|ramazan pidesi
+bazlama|hamur|Bazlama|bazlama|bazlama
+katmer-t|hamur|Tahinli Katmer|katmer|katmer
+cilbir|kahvalti|Çılbır|çılbır|cilbir poached eggs yogurt
+sucuklu|kahvalti|Sucuklu Yumurta|sucuklu yumurta|sucuk eggs
+muhlama|kahvalti|Muhlama|muhlama|kuymak
+omlet|kahvalti|Peynirli Omlet|omlet|cheese omelette
+krep|kahvalti|Krep|krep|crepes plate
+pankek|kahvalti|Pankek|pankek|pancakes stack
+baklava|tatli|Cevizli Baklava|baklava|baklava
+fistikli-baklava|tatli|Fıstıklı Baklava|fıstıklı baklava|pistachio baklava
+sobiyet|tatli|Şöbiyet|şöbiyet|sobiyet
+kunefe|tatli|Künefe|künefe|kunefe
+kadayif|tatli|Tel Kadayıf|tel kadayıf|kadayif
+burma|tatli|Burma Kadayıf|burma kadayıf|burma kadayif
+ekmek-kadayif|tatli|Ekmek Kadayıfı|ekmek kadayıfı|ekmek kadayifi
+sutlac|tatli|Fırın Sütlaç|sütlaç|sutlac rice pudding
+kazandibi|tatli|Kazandibi|kazandibi|kazandibi
+tavukgogsu|tatli|Tavukgöğsü|tavuk göğsü tatlısı|tavuk gogsu dessert
+muhallebi|tatli|Muhallebi|muhallebi|muhallebi pudding
+keskul|tatli|Keşkül|keşkül|keskul
+gullac|tatli|Güllaç|güllaç|gullac
+asure|tatli|Aşure|aşure|asure noah's pudding
+revani|tatli|Revani|revani|revani cake
+sekerpare|tatli|Şekerpare|şekerpare|sekerpare
+kemalpasa|tatli|Kemalpaşa Tatlısı|kemalpaşa tatlısı|kemalpasa dessert
+lokma|tatli|Lokma|lokma tatlısı|lokma dessert
+tulumba|tatli|Tulumba|tulumba tatlısı|tulumba
+hanim-gobegi|tatli|Hanım Göbeği|hanım göbeği tatlısı|hanim gobegi
+irmik-helva|tatli|İrmik Helvası|irmik helvası|semolina halva
+un-helva|tatli|Un Helvası|un helvası|flour halva
+kabak-tatli|tatli|Kabak Tatlısı|kabak tatlısı|candied pumpkin dessert
+ayva|tatli|Ayva Tatlısı|ayva tatlısı|quince dessert
+incir|tatli|Cevizli İncir Tatlısı|incir tatlısı|stuffed figs walnut dessert
+trilece|tatli|Trileçe|trileçe|trilece
+profiterol|tatli|Profiterol|profiterol|profiterole chocolate
+supangle|tatli|Supangle|supangle|chocolate pudding
+magnolia|tatli|Çilekli Magnolia|magnolia tatlısı|strawberry trifle cup
+mozaik|tatli|Mozaik Pasta|mozaik pasta|chocolate biscuit cake
+kek|tatli|Kakaolu Kek|kakaolu kek|marble cake
+islak-kek|tatli|Islak Kek|ıslak kek|brownie chocolate sauce
+havuclu-kek|tatli|Havuçlu Tarçınlı Kek|havuçlu kek|carrot cake
+elmali-kurabiye|tatli|Elmalı Kurabiye|elmalı kurabiye|apple cookies powdered sugar
+un-kurabiye|tatli|Un Kurabiyesi|un kurabiyesi|kurabiye
+kurabiye|tatli|Damla Çikolatalı Kurabiye|çikolatalı kurabiye|chocolate chip cookies
+aci-badem|tatli|Acıbadem Kurabiyesi|acıbadem kurabiyesi|almond cookies acibadem
+kavala|tatli|Kavala Kurabiyesi|kavala kurabiyesi|kourabiedes
+cheesecake|tatli|Limonlu Cheesecake|limonlu cheesecake|lemon cheesecake
+sansebastian|tatli|San Sebastian Cheesecake|san sebastian cheesecake|basque cheesecake
+tiramisu|tatli|Tiramisu|tiramisu|tiramisu
+ekler|tatli|Ekler|ekler pasta|chocolate eclair
+yas-pasta|tatli|Meyveli Yaş Pasta|yaş pasta|fruit cream cake
+elmali-turta|tatli|Elmalı Turta|elmalı turta|apple pie
+cevizli-sucuk|tatli|Cevizli Sucuk|cevizli sucuk|churchkhela
+lokum|tatli|Lokum|lokum|turkish delight
+halka-tatli|tatli|Halka Tatlısı|halka tatlısı|halka dessert churro ring
+laz-boregi|tatli|Laz Böreği|laz böreği|laz boregi
+hosmerim|tatli|Höşmerim|höşmerim|hosmerim
+zerde|tatli|Zerde|zerde|zerde saffron rice
+firin-elma|tatli|Tarçınlı Fırın Elma|fırında elma|baked apple cinnamon
+dondurma|tatli|Maraş Usulü Dondurma|maraş dondurması|dondurma
+vazo-puding|tatli|Muzlu Puding|muzlu puding|banana pudding
+ayran|icecek|Ayran|ayran|ayran
+limonata|icecek|Limonata|limonata|lemonade glass
+komposto|icecek|Kayısı Kompostosu|komposto|apricot compote
+serbet|icecek|Osmanlı Şerbeti|şerbet|ottoman sherbet
+salep|icecek|Salep|salep|salep drink
+margarita|ana|Margarita Pizza|evde margarita pizza tarifi|margherita pizza
+karisik-pizza|ana|Karışık Pizza|evde karışık pizza tarifi|mixed pizza
+tavuklu-pizza|ana|Tavuklu Pizza|tavuklu pizza tarifi|chicken pizza
+tava-pizza|ana|Tavada Pizza|tavada pizza tarifi|pan pizza
+hamburger|ana|Hamburger|evde hamburger tarifi|hamburger
+cheeseburger|ana|Cheeseburger|cheeseburger tarifi evde|cheeseburger
+tavuk-burger|ana|Çıtır Tavuk Burger|çıtır tavuk burger tarifi|crispy chicken burger
+sosisli|ana|Sosisli Sandviç|sosisli sandviç hot dog tarifi|hot dog
+citir-tavuk|ana|Çıtır Tavuk|çıtır tavuk kfc usulü tarifi|fried chicken
+nugget|ana|Tavuk Nugget|ev yapımı tavuk nugget tarifi|chicken nuggets
+kanat|ana|Soslu Tavuk Kanat|soslu tavuk kanat fırında tarifi|chicken wings
+sinitzel|ana|Tavuk Şinitzel|tavuk şinitzel tarifi|chicken schnitzel
+tavuk-durum|ana|Tavuk Dürüm|evde tavuk dürüm tarifi|chicken wrap
+et-durum|ana|Et Dürüm|evde et dürüm tarifi|beef wrap
+fajita|ana|Tavuklu Fajita|tavuk fajita tarifi|chicken fajita
+taco|ana|Taco|taco tarifi evde|taco
+burrito|ana|Burrito|burrito tarifi|burrito
+quesadilla|ana|Quesadilla|quesadilla tarifi|quesadilla
+kori-tavuk|ana|Köri Soslu Tavuk|köri soslu tavuk tarifi|chicken curry
+kremali-tavuk|ana|Kremalı Mantarlı Tavuk|kremalı mantarlı tavuk tarifi|creamy mushroom chicken
+tatli-eksi|ana|Tatlı Ekşi Tavuk|tatlı ekşi soslu tavuk tarifi|sweet and sour chicken
+stroganof|ana|Bef Stroganof|bef stroganof tarifi|beef stroganoff
+bonfile|ana|Mantar Soslu Biftek|mantar soslu biftek tarifi|steak mushroom sauce
+fish-chips|ana|Balık ve Patates Kızartması|fish and chips tarifi türkçe|fish and chips
+bolonez|pilav|Spagetti Bolonez|spagetti bolonez tarifi|spaghetti bolognese
+alfredo|pilav|Tavuklu Fettuccine Alfredo|fettuccine alfredo tarifi|fettuccine alfredo
+arrabbiata|pilav|Penne Arrabbiata|penne arrabbiata tarifi|penne arrabbiata
+carbonara|pilav|Spagetti Carbonara|carbonara makarna tarifi|carbonara
+lazanya|pilav|Lazanya|lazanya tarifi|lasagna
+ton-makarna|pilav|Ton Balıklı Makarna|ton balıklı makarna tarifi|tuna pasta
+mantarli-makarna|pilav|Kremalı Mantarlı Makarna|kremalı mantarlı makarna tarifi|creamy mushroom pasta
+noodle|pilav|Tavuklu Noodle|tavuklu noodle tarifi|chicken noodles
+risotto|pilav|Mantarlı Risotto|mantarlı risotto tarifi|mushroom risotto
+patates-kizartma|pilav|Patates Kızartması|çıtır patates kızartması tarifi|french fries
+elma-dilim|pilav|Elma Dilim Patates|elma dilim patates tarifi fırında|potato wedges
+sezar|salata|Sezar Salata|sezar salata tarifi|caesar salad
+ton-salata|salata|Ton Balıklı Salata|ton balıklı salata tarifi|tuna salad
+makarna-salata|salata|Makarna Salatası|makarna salatası tarifi|pasta salad
+sogan-halkasi|salata|Soğan Halkası|soğan halkası tarifi|onion rings
+karisik-tost|kahvalti|Karışık Tost|karışık tost tarifi evde|toastie
+club|kahvalti|Kulüp Sandviç|club sandviç tarifi|club sandwich
+fransiz-tost|kahvalti|Fransız Tostu|fransız tostu tarifi|french toast
+waffle|tatli|Waffle|evde waffle tarifi|waffle
+brownie|tatli|Brownie|brownie tarifi|brownie
+sufle|tatli|Çikolatalı Sufle|çikolatalı sufle tarifi|chocolate souffle
+cikolatali-kurabiye|tatli|Damla Çikolatalı Kurabiye|damla çikolatalı kurabiye tarifi|chocolate chip cookies
+donut|tatli|Donut|donut tarifi|donut
+churros|tatli|Churros|churros tarifi|churros
+milkshake|icecek|Çikolatalı Milkshake|milkshake tarifi|chocolate milkshake

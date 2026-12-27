@@ -1,0 +1,381 @@
+@tavuk-sis|4|15|15|saglikli,cocuk,ramazan|Yoğurtla marine, kupkuru değil sulu sulu.
+tavukgogsu=700,yogurt=80,zeytinyagi=25,salca=15,sarimsak=8,kekik=2,kirmizibiber=4,ybiber=120,domates=200,tuz=9
+>Tavuğu kuşbaşı doğra, yoğurt, yağ, salça, sarımsak ve baharatla marine et. [60]
+>Biber ve domatesle şişe diz.
+>Kızgın ızgara ya da tavada çevirerek pişir. [12]
+@ali-nazik|4|25|30|misafir|Antep'in yoğurtlu patlıcanı, üstünde cızır cızır et.
+patlican=900,yogurt=400,sarimsak=12,kiyma=450,bsalca=15,domates=130,tereyag=45,pulbiber=4,tuz=10
+>Patlıcanları közle, soyup ince kıy. [15]
+>Sarımsaklı yoğurtla karıştır, tuzunu ayarla.
+>Kıymayı tereyağında kavur, biber salçası ve domatesi ekle. [12]
+>Patlıcanı tabağa yay, kıymayı üstüne dök, kızgın tereyağıyla bitir.
+@cokertme|4|20|25|misafir|Bodrum'dan kibrit patates, yoğurt ve et.
+dana=500,patates=700,yogurt=350,sarimsak=8,domates=260,salca=15,siviyag=70,tereyag=25,tuz=10,karabiber=2
+>Patatesi kibrit çöpü gibi incecik doğra, kurula, çıtır olana kadar kızart. [8]
+>Eti ince şerit kes, yüksek ateşte mühürle, tuzla. [8]
+>Domates ve salçadan sos pişir. [6]
+>Patatesin üstüne sarımsaklı yoğurt, et, sos ve kızgın tereyağı koy.
+@beyti|4|25|20|misafir|Lavaşa sarılı, soslu, yoğurtlu.
+kiyma=600,lavas=280,yogurt=350,domates=260,salca=25,sarimsak=12,tereyag=40,maydanoz=12,pulbiber=4,tuz=10
+>Kıyma, sarımsak, maydanoz ve baharatı yoğur, uzun köfteler yapıp ızgarada pişir. [12]
+>Lavaşa sarıp dilimle, tabağa diz.
+>Domates, salça ve tereyağından sos yap, üstüne gezdir, yoğurtla servis et. [8]
+@patlican-kebap|4|25|40|misafir|Köfte patlıcan köfte patlıcan diye giden tepsi.
+kiyma=600,patlican=900,ybiber=100,domates=260,sogan=80,siviyag=30,salca=15,tuz=11,karabiber=2,su=100
+>Kıymayı rendelenmiş soğan ve baharatla yoğur, ceviz büyüklüğünde parçala.
+>Patlıcanı kalın halka kes, köfteyle sırayla tepsiye diz, biber ve domatesi yerleştir.
+>Yağ ve salçalı suyu gezdir, 200 derecede pişir. [40]
+@tavuk-sote|4|10|25|saglikli,kolay,ramazan|Yarım saatte tamam, pilavla şahane.
+tavukgogsu=600,sogan=110,ybiber=100,kbiber=90,domates=260,salca=15,siviyag=30,sarimsak=8,kekik=2,tuz=9
+>Tavuğu kuşbaşı doğra, kızgın yağda suyunu çekene kadar çevir. [10]
+>Soğan ve biberleri ekle. [5]
+>Sarımsak, salça, domates ve baharatı kat, kısık ateşte pişir. [10]
+@et-sote|4|15|45|misafir|Sacda pişmiş gibi, biberli domatesli.
+dana=650,sogan=150,ybiber=120,domates=260,tereyag=25,siviyag=20,kekik=2,tuz=10,karabiber=2
+>Eti kızgın yağda suyunu salıp çekene kadar kavur. [25]
+>Soğan ve biberi ekle. [8]
+>Domates, tereyağı ve baharatı kat, bir on dakika daha çevir. [10]
+@firin-tavuk|4|15|60|kolay,cocuk,ramazan|Tek tepsi, sıfır dert, nar gibi.
+tavuk=1000,patates=700,sogan=110,yogurt=60,salca=25,siviyag=35,sarimsak=12,kekik=3,kirmizibiber=4,tuz=12
+>Yoğurt, salça, yağ, sarımsak ve baharatı karıştır, tavuğu buna bula, dinlendir. [30]
+>Patates ve soğanı kalan sosla harmanla, tepsiye yay, tavukları üstüne diz.
+>200 derecede üstü kızarana kadar pişir. [60]
+@kavurma|4|10|75|bayram|Kurban Bayramı sabahının kokusu.
+dana=900,tereyag=40,sogan=110,tuz=10,karabiber=2,kekik=2
+>Eti kısık ateşte kendi suyunu salıp çekene kadar pişir. [50]
+>Tereyağını ekle, kızarana kadar kavur. [15]
+>Soğan, tuz ve baharatı kat, birkaç dakika daha çevir. [8]
+@kuzu-tandir|6|15|210|misafir,bayram|Kemiğinden kendiliğinden ayrılan sabır yemeği.
+kuzubut=1500,tereyag=40,sogan=220,sarimsak=20,kekik=3,defne=0.6,tuz=14,karabiber=3,su=300
+>Eti tuz, baharat ve tereyağıyla ov.
+>Soğan ve sarımsağın üstüne yerleştir, suyu ekle, kâğıt ve folyoyla sıkıca kapat.
+>150 derece fırında ağır ağır pişir. [195]
+>Üstünü açıp kızart. [15]
+@kuzu-incik|4|15|120|misafir,bayram,ramazan|Sebzeli sosunda ağır pişmiş incik.
+kuzuincik=1400,patates=400,havuc=160,sogan=150,salca=30,siviyag=30,sarimsak=16,kekik=2,defne=0.4,tuz=12,su=700
+>İncikleri yağda her yanı kızarana kadar mühürle. [12]
+>Soğan, sarımsak ve salçayı çevir, incikleri ve suyu ekle, kısık ateşte pişir. [80]
+>Patates ve havucu ekle, sebzeler yumuşayana kadar devam et. [30]
+@hamsi|4|20|15|saglikli,kolay|Mısır ununda çıtır çıtır, Karadeniz selamı.
+hamsi=900,misirunu=100,siviyag=60,tuz=9,limonsuyu=30,sogan=80
+>Hamsileri ayıkla, yıka, tuzla ve süz.
+>Mısır ununa bula, yağlı tavaya papatya gibi sıkıca diz.
+>Altı kızarınca kapakla çevirip diğer yüzünü de kızart. [10]
+>Limon ve soğanla ver.
+@levrek|4|15|30|saglikli,misafir|Limonlu, defneli, tertemiz bir lezzet.
+levrek=1200,sogan=110,domates=130,zeytinyagi=35,limonsuyu=30,defne=0.8,sarimsak=8,tuz=10
+>Temizlenmiş balığa iki üç çizik at, tuz, yağ ve limonla ov.
+>Tepsiye soğan ve domates ser, balığı koy, içine sarımsak ve defne yerleştir.
+>190 derecede pişir. [28]
+@somon|4|10|20|saglikli,kolay|Yirmi dakikada omega dolu akşam.
+somon=720,zeytinyagi=20,limonsuyu=30,sarimsak=6,dereotu=8,tuz=7,karabiber=1,brokoli=300
+>Yağ, limon, sarımsak, dereotu ve tuzu karıştır.
+>Somonu ve brokoliyi tepsiye diz, sosu gezdir.
+>200 derecede pişir. [15]
+@balik-ekmek|4|15|12|kolay|Eminönü'nü mutfağa getiriyoruz.
+uskumru=520,ekmek=480,marul=80,sogan=110,domates=130,limonsuyu=30,siviyag=20,tuz=7
+>Fileto balıkları tuzla, kızgın tavada önce deri tarafı alta gelecek şekilde pişir. [8]
+>Ekmeği aynı tavada hafif ısıt.
+>Marul, soğan, domates ve balığı koy, limonu bolca sık.
+@ispanak|4|15|25|saglikli,ekonomik|Pirinçli, kıymalı, üstüne yoğurt.
+ispanak=1000,kiyma=150,sogan=110,pirinc=40,salca=20,siviyag=25,tuz=9,su=200,yogurt=200
+>Soğanı ve kıymayı yağda kavur, salçayı ekle. [8]
+>Yıkanmış, iri doğranmış ıspanağı azar azar kat, sönünce pirinç ve suyu ekle.
+>Kısık ateşte pişir, yoğurtla ver. [18]
+@bezelye|4|10|35|saglikli,cocuk|Havuçlu patatesli, çocukların da sevdiği.
+bezelye=600,dana=200,patates=200,havuc=120,sogan=110,salca=25,siviyag=30,tuz=9,su=500
+>Eti yağda mühürle, soğanı ekle, salçayla çevir, biraz suyla pişir. [20]
+>Havuç, patates, bezelye ve kalan suyu ekle, sebzeler yumuşayana kadar pişir. [20]
+@pirasa|4|15|35|saglikli,etsiz|Limonu bol, havuçlu, pirinçli.
+pirasa=800,havuc=160,pirinc=40,zeytinyagi=55,limonsuyu=30,seker=6,tuz=8,su=300
+>Pırasayı iki parmak kalınlığında, havucu halka doğra.
+>Zeytinyağında havucu çevir, pırasayı ekle.
+>Pirinç, tuz, şeker ve suyu kat, kısık ateşte pişir. [30]
+>Limonunu sık, ılık ya da soğuk ver.
+@kereviz|4|20|35|saglikli,etsiz|Portakal suyuyla pişen kış güzeli.
+kereviz=900,havuc=120,patates=150,portakal=180,limonsuyu=30,zeytinyagi=55,sogan=80,seker=5,tuz=8,dereotu=8,su=200
+>Kerevizi soy, dilimle, kararmasın diye limonlu suda beklet.
+>Soğan ve havucu zeytinyağında çevir, kereviz ve patatesi ekle.
+>Portakalın suyunu, suyu, tuzu ve şekeri kat, pişir. [30]
+>Soğuyunca dereotuyla servis et.
+@enginar|4|15|35|saglikli,etsiz,misafir|Göbeği garnitürlü, bahar sofrası.
+enginar=480,bezelye=120,havuc=100,patates=120,sogan=80,limonsuyu=40,zeytinyagi=55,un=6,seker=5,tuz=8,dereotu=8,su=300
+>Enginarları limonlu, unlu suda beklet.
+>Soğan ve küp sebzeleri zeytinyağında çevir, enginarların içine doldur.
+>Limon, tuz, şeker ve suyu ekle, kapağı kapalı pişir. [32]
+>Dereotuyla soğuk servis et.
+@bamya|4|20|35|saglikli|Ekşisi yerinde, salyası olmayan bamya.
+bamya=600,dana=200,sogan=110,domates=260,limonsuyu=45,salca=15,siviyag=30,tuz=8,su=250
+>Bamyaların başını külah gibi soy, limonlu suda beklet.
+>Eti soğanla kavur, salça ve domatesi ekle, biraz suyla pişir. [20]
+>Bamyayı ve kalan limonu kat, karıştırmadan, tencereyi sallayarak pişir. [18]
+@turlu|5|20|45|saglikli,etsiz|Yazın bütün bahçesi tek tencerede.
+patlican=300,kabak=250,patates=250,tfasulye=200,ybiber=80,domates=390,sogan=110,sarimsak=12,zeytinyagi=55,salca=15,tuz=10,su=200
+>Sebzeleri iri doğra, patlıcanı tuzlu suda beklet.
+>Soğanı yağda çevir, fasulyeyi ve patatesi ekle. [8]
+>Kalan sebzeler, salça ve suyu kat, kısık ateşte pişir. [35]
+@karnabahar|4|10|35|saglikli,etsiz,kolay|Baharatlı, kenarları çıtır.
+karnabahar=900,zeytinyagi=40,sarimsak=8,kirmizibiber=5,kimyon=2,tuz=8,yogurt=250
+>Karnabaharı çiçeklere ayır, yıkayıp iyice kurula.
+>Yağ, sarımsak ve baharatla harmanla, tepsiye tek sıra yay.
+>210 derecede kızarana kadar pişir, yoğurtla ver. [32]
+@kabak-mucver|4|20|20|etsiz,kolay,cocuk|Dereotlu, peynirli, tavadan sıcak sıcak.
+kabak=600,yumurta=110,un=100,peynir=80,dereotu=15,ysogan=45,siviyag=60,tuz=6,karabiber=1
+>Kabağı rendele, tuzla, suyunu iyice sık. [10]
+>Yumurta, un, peynir, dereotu ve yeşil soğanla karıştır.
+>Kızgın yağa kaşıkla dök, iki yüzünü kızart. [12]
+@patates-yemek|4|15|45|ekonomik,kolay|Az malzeme, çok lezzet.
+patates=800,dana=250,sogan=110,salca=25,siviyag=30,ybiber=50,tuz=10,karabiber=2,su=600
+>Eti yağda mühürle, soğan ve biberi ekle, salçayla çevir.
+>Suyun yarısıyla et yumuşayana kadar pişir. [25]
+>İri küp patatesi ve kalan suyu ekle. [20]
+@patates-oturtma|4|20|40|cocuk|Patates üstüne kıyma, üstüne domates.
+patates=900,kiyma=300,sogan=110,ybiber=75,domates=260,salca=25,siviyag=50,tuz=10,karabiber=2,su=250
+>Patatesi yarım parmak halka kes, yağlayıp fırında renklendir. [20]
+>Soğan, biber ve kıymayı kavur, domatesi ekle. [10]
+>Patateslerin üstüne kıymalı harcı paylaştır, salçalı suyu dök, 190 derecede pişir. [25]
+@papaz|4|15|90|misafir|Arpacık soğanlı, sirkeli, tarçın dokunuşlu.
+dana=650,sogan=450,sarimsak=20,salca=20,sirke=30,zeytinyagi=40,tarcin=1,tuz=10,su=500
+>Eti yağda mühürle. [10]
+>Küçük soğanları ve sarımsağı bütün bırakıp ekle, çevir.
+>Salça, sirke, tarçın ve sıcak suyu kat, ağır ateşte pişir. [75]
+@cag|4|30|25|misafir|Erzurum usulü, yatık şişten ince ince.
+kuzubut=800,sogan=150,yogurt=60,tuz=10,karabiber=3,lavas=280,domates=200,ybiber=100
+>Eti ince yaprak kes, soğan suyu, yoğurt ve baharatla bir gece beklet.
+>Şişe sıkıca sar, köz ızgarada çevirerek pişir. [20]
+>Piştikçe ince kes, lavaşla servis et.
+@doner|4|20|20|misafir|Ev tavasında yaprak döner.
+doner=700,sogan=80,yogurt=50,sut=50,lavas=280,domates=200,marul=80,siviyag=15,tuz=10,karabiber=3,kekik=1
+>İnce dilim eti soğan suyu, yoğurt, süt ve baharatla beklet. [120]
+>Kızgın tavada az az, ince yayarak pişir. [12]
+>Lavaş, domates ve marulla servis et.
+@kagit-kebabi|4|20|75|misafir|Paketi açınca çıkan o buhar.
+kuzu=650,patates=300,havuc=100,bezelye=80,sogan=110,domates=130,tereyag=30,kekik=2,tuz=10,karabiber=2
+>Eti yağda mühürle, soğanı ekle. [10]
+>Küp sebzeler, domates ve baharatla karıştır.
+>Yağlı kâğıtlara paylaştır, sıkıca kapat, 180 derecede pişir. [65]
+@perde-pilavi|6|45|50|misafir,bayram|Siirt'in düğün pilavı, kendi evinde saklı.
+un=250,yogurt=60,yumurta=55,tereyag=90,pirinc=350,tavukgogsu=350,badem=70,camfistik=25,kusuzumu=30,tuz=12,karabiber=3,yenibahar=2,su=600
+>Tavuğu haşlayıp didikle, suyunu sakla. [30]
+>Un, yoğurt, yumurta ve yağın bir kısmıyla yumuşak hamur yoğur, dinlendir. [20]
+>Pirinci yağda çevir, tavuk suyuyla demle, tavuk, badem, fıstık, üzüm ve baharatı kat. [15]
+>Tereyağlı kalıba badem dizip hamuru yay, pilavı doldur, hamurla kapat.
+>180 derecede kızarana kadar pişir, ters çevir. [40]
+@hamsili-pilav|5|30|40|misafir|Hamsiden duvar, içinde mis gibi pilav.
+hamsi=800,pirinc=300,sogan=150,camfistik=20,kusuzumu=25,tereyag=40,siviyag=20,maydanoz=10,nane=3,yenibahar=2,tuz=11,su=450
+>Hamsilerin kılçığını çıkar, tuzla.
+>Soğan ve fıstığı yağda çevir, pirinci, üzümü ve baharatı ekle, suyla demle. [15]
+>Yağlı tepsiye hamsileri dışarı taşacak gibi diz, pilavı doldur, hamsilerle kapat.
+>200 derecede kızart. [25]
+@pirinc|4|15|20|etsiz,kolay,ramazan|Tane tane, tereyağlı, şehriyeli.
+pirinc=380,sehriye=30,tereyag=40,siviyag=10,tuz=8,su=570
+>Pirinci ılık tuzlu suda beklet, suyu berraklaşana kadar yıka. [15]
+>Şehriyeyi yağda kahverengi olana kadar kavur, pirinci ekleyip çevir. [3]
+>Sıcak suyu dök, suyunu çekene kadar kısık ateşte pişir. [12]
+>Üstüne havlu kâğıt koyup demlendir. [15]
+@bulgur|4|10|20|saglikli,etsiz,kolay,ekonomik|Domatesli biberli, her yemeğin yoldaşı.
+bulgur=360,sogan=110,ybiber=50,domates=200,salca=20,tereyag=25,siviyag=15,tuz=8,su=650
+>Soğan ve biberi yağda yumuşat, salça ve domatesi ekle. [6]
+>Bulguru kat, bir iki çevir, sıcak suyu dök.
+>Suyunu çekene kadar pişir, demlendir. [15]
+@ic-pilav|5|15|25|misafir,bayram|Fıstıklı, üzümlü, baharatı zengin.
+pirinc=380,sogan=110,camfistik=30,kusuzumu=35,tereyag=50,yenibahar=2,tarcin=1,dereotu=10,tuz=9,su=570
+>Fıstığı tereyağında renklendir, soğanı ekle. [5]
+>Pirinci kavur, üzüm ve baharatı kat, sıcak suyu ekle. [12]
+>Demlendir, dereotuyla karıştır. [15]
+@nohutlu|4|15|20|etsiz,ekonomik,ramazan|Sokak pilavcısı usulü.
+pirinc=380,hnohut=165,tereyag=45,tuz=8,karabiber=1,su=570
+>Pirinci tereyağında çevir, nohudu ekle. [3]
+>Sıcak suyu ve tuzu kat, suyunu çekene kadar pişir. [12]
+>Demlendir, karabiberle servis et. [15]
+@tavuklu-pilav|4|15|40|kolay,cocuk,ekonomik|Tek tabakta tam öğün.
+pirinc=350,tavukgogsu=400,tereyag=45,hnohut=100,tuz=9,karabiber=2,su=900
+>Tavuğu suda haşla, didikle, suyunu sakla. [25]
+>Pirinci tereyağında çevir, tavuk suyunun yeterini ekleyip pişir. [12]
+>Nohut ve tavuğu üstüne koy, demlendir. [12]
+@ozbek|6|20|60|misafir|Havuçlu, etli, kazan pilavı.
+pirinc=450,kuzu=500,havuc=350,sogan=220,siviyag=70,hnohut=100,sarimsak=20,kimyon=4,tuz=12,su=800
+>Eti kızgın yağda mühürle, soğanı ekle. [12]
+>Kibrit havucu kat, kimyonla çevir, az suyla eti yumuşat. [30]
+>Nohut ve yıkanmış pirinci yay, karıştırmadan sıcak suyu dök, sarımsağı ortasına göm.
+>Suyunu çekene kadar pişir, demlendir. [18]
+@meyhane|4|10|20|saglikli,etsiz|Bol domatesli, acılı bulgur.
+bulgur=340,domates=390,ybiber=100,sogan=110,sarimsak=8,salca=20,zeytinyagi=40,pulbiber=4,nane=2,tuz=9,su=450
+>Soğan, biber ve sarımsağı zeytinyağında çevir. [6]
+>Salça ve domatesi ekle, suyunu biraz salsın.
+>Bulgur ve sıcak suyu kat, pişir, demlendir. Naneyle bitir. [15]
+@firik|4|10|30|saglikli|İsli kokusuyla Güneydoğu.
+firik=350,dana=200,sogan=110,tereyag=45,hnohut=80,tuz=9,karabiber=2,su=850
+>Eti tereyağında mühürle, soğanı ekle, az suyla yumuşat. [25]
+>Yıkanmış firiği ve nohudu kat, sıcak suyu ekle. [20]
+>Demlendirip servis et. [10]
+@eriste|4|5|15|etsiz,kolay,cocuk|Cevizli peynirli, anneanne usulü.
+eriste=400,tereyag=45,ceviz=60,peynir=100,tuz=8
+>Erişteyi tuzlu suda haşla, süz. [9]
+>Tereyağını erit, erişteyi içinde çevir. [2]
+>Ceviz ve peyniri serpip servis et.
+@firin-makarna|6|15|45|cocuk,misafir,ramazan|Beşamelli, kaşarlı, kenarı çıtır.
+makarna=500,sut=800,un=56,tereyag=60,yumurta=55,kasar=150,peynir=80,tuz=10,karabiber=1
+>Makarnayı bir dakika eksik haşla, süz. [9]
+>Tereyağında unu kavur, sütü ekleyip beşamel yap, ılıyınca yumurtayı kat. [8]
+>Makarnayı sosun yarısı ve beyaz peynirle karıştır, tepsiye yay, kalan sosu dök, kaşarı serp.
+>190 derecede kızart. [30]
+@salcali-makarna|4|5|20|etsiz,kolay,cocuk,ekonomik|Her evin en hızlı kurtarıcısı.
+makarna=400,domates=520,salca=20,zeytinyagi=35,sarimsak=8,kekik=1,seker=3,tuz=9
+>Sarımsağı zeytinyağında çevir, salça ve rendelenmiş domatesi ekle, koyulaşana kadar pişir. [12]
+>Makarnayı bol tuzlu suda haşla. [9]
+>Sosla harmanla, kekik serp.
+@kiymali-makarna|4|10|30|cocuk,kolay|Bol soslu, tabak sıyırtan.
+makarna=400,kiyma=300,sogan=110,havuc=80,domates=260,salca=30,siviyag=15,sarimsak=8,tuz=10,karabiber=2,su=200
+>Soğan ve havucu yağda çevir, kıymayı ekle, suyunu çekene kadar kavur. [10]
+>Sarımsak, salça, domates ve suyu kat, kısık ateşte pişir. [15]
+>Haşlanmış makarnanın üstüne dök. [9]
+@patates-pure|4|10|25|etsiz,cocuk,kolay|Sütü tereyağı bol, bulut gibi.
+patates=900,sut=200,tereyag=50,tuz=8,karabiber=1
+>Patatesleri soyup haşla, süz. [20]
+>Sıcakken ez, tereyağını ve ılık sütü azar azar yedir.
+>Tuz ve karabiberle tatlandır.
+@firin-patates|4|10|40|etsiz,kolay,cocuk|Kızartma tadında, az yağlı.
+patates=1000,zeytinyagi=35,kekik=2,kirmizibiber=5,sarimsak=8,tuz=9
+>Patatesi elma dilimi doğra, suda beklet, iyice kurula. [10]
+>Yağ ve baharatla harmanla, tepsiye tek sıra yay.
+>210 derecede arada çevirerek kızart. [38]
+@kumpir|4|15|70|cocuk,misafir|Ortaköy havası, malzemesi sana kalmış.
+patates=1200,tereyag=50,kasar=120,misir=120,sosis=120,tursu=60,zeytin=40,mayonez=40,ketcap=40,tuz=6
+>Patatesleri yıka, yağla, folyosuz 200 derecede içi yumuşayana kadar pişir. [65]
+>Ortadan yar, içini tereyağı ve kaşarla ezip karıştır.
+>Üstünü mısır, sosis, turşu ve zeytinle doldur, sosları gezdir.
+@coban|4|15|0|saglikli,etsiz,kolay,ramazan|Sofranın değişmeyen serinliği.
+domates=390,salatalik=240,ybiber=50,sogan=80,maydanoz=15,zeytinyagi=30,limonsuyu=30,tuz=5
+>Domates, salatalık, biber ve soğanı minik küp doğra.
+>Maydanozu kıy, ekle.
+>Yağ, limon ve tuzu servis etmeden hemen önce gezdir.
+@gavurdagi|4|20|0|saglikli,etsiz,misafir|Cevizli, nar ekşili, incecik kıyılmış.
+domates=520,sogan=80,ybiber=50,ceviz=70,maydanoz=20,nareksisi=30,zeytinyagi=35,sumak=4,pulbiber=2,tuz=5
+>Domatesin çekirdeklerini al, bütün sebzeleri incecik kıy.
+>Cevizi iri döv, yarısını salataya kat.
+>Nar ekşisi, yağ ve baharatla karıştır, kalan cevizi üstüne serp.
+@kisir|6|25|0|saglikli,etsiz,misafir,ekonomik|Gün masasının başrolü.
+ibulgur=340,salca=36,bsalca=18,domates=200,ysogan=75,maydanoz=50,tnane=15,marul=100,zeytinyagi=55,nareksisi=36,limonsuyu=45,pulbiber=4,tuz=9,su=360
+>Bulguru sıcak suyla ıslat, kapağını kapat. [15]
+>Salçaları zeytinyağında bir dakika çevir, bulgura yedir.
+>İnce kıyılmış yeşillikleri ve domatesi ekle.
+>Nar ekşisi, limon ve baharatla karıştır, marulla servis et.
+@piyaz|4|15|0|saglikli,etsiz,kolay|Köftenin en yakın arkadaşı.
+hfasulye=500,sogan=80,domates=130,yumurta=110,maydanoz=20,zeytinyagi=35,sirke=30,sumak=4,zeytin=30,tuz=6
+>Yumurtaları katı haşla. [10]
+>Soğanı piyazlık doğra, tuz ve sumakla ov.
+>Fasulye, domates, maydanoz ve soğanı karıştır, yağ ve sirkeyi gezdir, yumurta ve zeytinle süsle.
+@mevsim|4|15|0|saglikli,etsiz,kolay,ramazan|Ne varsa dolapta, hepsi kasede.
+marul=300,havuc=80,kirmizilahana=100,salatalik=120,domates=130,zeytinyagi=25,limonsuyu=30,nareksisi=10,tuz=5
+>Marulu elinle parçala, havucu rendele, lahanayı ince kıy.
+>Salatalık ve domatesi ekle.
+>Yağ, limon, nar ekşisi ve tuzdan sos yapıp gezdir.
+@patates-salata|4|15|25|etsiz,kolay,ekonomik|Taze soğanlı, limonlu, sumaklı.
+patates=900,ysogan=60,maydanoz=20,dereotu=10,zeytinyagi=40,limonsuyu=35,sumak=3,pulbiber=3,tuz=8
+>Patatesleri kabuğuyla haşla, soy, küp doğra. [25]
+>Sıcakken yağ, limon ve baharatla harmanla ki içine çeksin.
+>Yeşillikleri ekle, soğut.
+@rus|6|20|20|etsiz,misafir|Doğum günü tabaklarının vazgeçilmezi.
+patates=450,havuc=160,bezelye=150,tursu=100,mayonez=120,yogurt=100,tuz=6
+>Patates ve havucu minik küp doğra, ayrı ayrı haşla. [12]
+>Bezelyeyi haşla, turşuyu küp doğra. [5]
+>Soğuyunca mayonez ve yoğurtla karıştır, dolapta dinlendir. [30]
+@yesil-mercimek-s|4|10|25|saglikli,etsiz|Protein dolu, ofise de götürülür.
+ymercimek=200,kbiber=90,ysogan=45,maydanoz=20,domates=130,zeytinyagi=30,limonsuyu=30,nareksisi=10,tuz=7
+>Mercimeği dağılmadan haşla, süz, soğut. [22]
+>Sebzeleri küçük doğrayıp ekle.
+>Yağ, limon, nar ekşisi ve tuzla karıştır.
+@roka|4|10|0|saglikli,etsiz,kolay|Balığın yanına, peynirli cevizli.
+roka=180,domates=150,ceviz=40,lor=80,zeytinyagi=25,limonsuyu=20,nareksisi=10,tuz=4
+>Rokayı yıka, kurula, iri doğra.
+>Domates, ceviz ve peyniri üstüne dağıt.
+>Yağ, limon ve nar ekşisini gezdir.
+@nohut-s|4|15|0|saglikli,etsiz,kolay|Tok tutan, renkli, beş dakikalık.
+hnohut=480,salatalik=120,domates=150,sogan=60,maydanoz=20,zeytinyagi=30,limonsuyu=30,kimyon=2,tuz=6
+>Nohudu süz, durula.
+>Sebzeleri nohut boyunda doğra.
+>Yağ, limon, kimyon ve tuzla harmanla.
+@semizotu|4|15|0|saglikli,etsiz,kolay,ramazan|Yazın en ferah mezesi.
+semizotu=350,syogurt=300,sarimsak=6,zeytinyagi=20,tuz=5,pulbiber=2
+>Semizotunu ayıkla, yıka, iyice kurula.
+>Sarımsaklı yoğurtla karıştır, tuzunu ayarla.
+>Zeytinyağı ve pul biberle süsle.
+@cacik|4|10|0|saglikli,etsiz,kolay,ramazan|Buz gibi, naneli.
+yogurt=500,salatalik=300,sarimsak=6,nane=2,zeytinyagi=10,tuz=5,su=250
+>Yoğurdu suyla çırp.
+>Salatalığı rendele ya da ince doğra, sarımsağı ez, ekle.
+>Tuzla, nane ve zeytinyağı gezdir, soğuk ver.
+@haydari|4|10|0|etsiz,kolay,misafir,ramazan|Süzme yoğurt, nane, sarımsak.
+syogurt=400,peynir=60,sarimsak=8,nane=2,dereotu=8,zeytinyagi=20,tuz=3
+>Naneyi zeytinyağında kısık ateşte bir dakika ısıt, soğut.
+>Yoğurt, ezilmiş peynir, sarımsak ve dereotunu karıştır.
+>Naneli yağı yedir, dolapta dinlendir. [30]
+@havuc-tarator|4|10|8|saglikli,etsiz,kolay|Turuncu, yoğurtlu, çok sevilen.
+havuc=400,syogurt=300,zeytinyagi=25,sarimsak=8,ceviz=20,tuz=5
+>Havucu rendele, zeytinyağında suyunu çekene kadar çevir, soğut. [8]
+>Sarımsaklı yoğurtla karıştır, tuzla.
+>Cevizle süsle.
+@patlican-salata|4|15|25|saglikli,etsiz,ramazan|Köz kokusu her şeydir.
+patlican=900,kbiber=180,domates=130,sarimsak=8,zeytinyagi=35,limonsuyu=25,maydanoz=10,tuz=7
+>Patlıcan ve biberleri közle. [22]
+>Soyup kıy, fazla suyunu süz.
+>Domates, sarımsak, limon ve yağla karıştır, maydanoz serp.
+@babagannus|4|15|25|saglikli,etsiz,misafir|Tahinli, isli, ipek gibi.
+patlican=900,tahin=60,syogurt=80,sarimsak=8,limonsuyu=30,zeytinyagi=20,tuz=6
+>Patlıcanları iyice közle, soy, suyunu süz. [25]
+>Tahin, yoğurt, sarımsak ve limonla ezerek karıştır.
+>Zeytinyağı gezdirip servis et.
+@humus|6|10|0|saglikli,etsiz,misafir|Pürüzsüz, kimyonlu, sıcak ekmekle.
+hnohut=500,tahin=100,limonsuyu=50,sarimsak=8,zeytinyagi=30,kimyon=3,kirmizibiber=2,tuz=7,su=80
+>Nohudun kabuklarını ovarak ayır.
+>Tahin, limon, sarımsak, kimyon ve soğuk suyla uzun uzun blenderdan geçir. [5]
+>Tabağa yay, zeytinyağı ve toz biber gezdir.
+@acili-ezme|4|20|0|saglikli,etsiz,misafir|Kebapçı usulü, bıçakla kıyılmış.
+domates=450,kbiber=120,sogan=80,ybiber=40,bsalca=25,sarimsak=6,maydanoz=20,nareksisi=25,zeytinyagi=25,pulbiber=5,tuz=6
+>Bütün sebzeleri bıçakla incecik kıy, fazla suyunu süz.
+>Salça, nar ekşisi, yağ ve baharatı kat.
+>Dolapta dinlendir ki tatlar otursun. [30]
+@muhammara|6|15|5|etsiz,misafir|Cevizli, közlenmiş biberli, ekmeklik.
+ceviz=150,kbiber=270,bsalca=50,galeta=50,nareksisi=30,sarimsak=8,zeytinyagi=50,kimyon=3,pulbiber=4,tuz=5
+>Biberleri közle, soy. [12]
+>Ceviz, biber, salça, galeta unu ve sarımsağı robottan geçir.
+>Nar ekşisi, yağ ve baharatla karıştır.
+@saksuka|4|20|25|etsiz,ramazan|Kızarmış sebze, domates sosu.
+patlican=600,kabak=200,ybiber=100,patates=200,domates=450,sarimsak=12,siviyag=70,tuz=9,sirke=10
+>Sebzeleri küp doğra, patlıcanı tuzlu suda beklet, kurula. [15]
+>Sebzeleri sırayla kızart, kâğıt havluya al. [15]
+>Domates ve sarımsaktan koyu bir sos pişir, sirkeyle tatlandır. [10]
+>Sebzelerin üstüne dök, soğuk ver.
+@fava|6|10|45|saglikli,etsiz,misafir|Ege'nin dereotlu baklası.
+bakla=300,sogan=110,zeytinyagi=60,seker=6,limonsuyu=25,dereotu=15,tuz=8,su=1000
+>Baklayı yıka, soğan, şeker ve suyla dağılana kadar pişir. [40]
+>Zeytinyağının yarısı ve tuzla blenderdan geçir.
+>Kaba dök, soğuyup donsun. [120]
+>Dilimle, dereotu, limon ve kalan yağla servis et.
+@cig-kofte|6|45|0|etsiz,saglikli|Etsiz, marulla, bol limonlu.
+ibulgur=400,isot=30,salca=40,bsalca=40,sogan=110,sarimsak=12,nareksisi=30,zeytinyagi=45,ysogan=60,maydanoz=40,marul=200,limonsuyu=45,kimyon=3,tuz=12,su=350
+>Bulguru isot, salçalar, soğan ve sarımsakla karıştır, azar azar suyla yoğurmaya başla.
+>Bulgur yumuşayıp macunlaşana kadar yoğur. [30]
+>Yağ, nar ekşisi ve yeşillikleri ekle, avucunda sık.
+>Marul ve limonla servis et.
+@pancar|4|10|45|saglikli,etsiz|Mor mor, yoğurtlu ya da sirkeli.
+pancar=600,sarimsak=8,sirke=30,zeytinyagi=25,maydanoz=8,tuz=6
+>Pancarları kabuğuyla haşla. [45]
+>Soyup dilimle.
+>Sarımsak, sirke, yağ ve tuzla karıştır, dolapta dinlendir. [30]
+@lahana-s|4|15|0|saglikli,etsiz,kolay,ekonomik|Çıtır çıtır, limonla ovulmuş.
+kirmizilahana=500,havuc=100,limonsuyu=40,zeytinyagi=25,sirke=10,tuz=7
+>Lahanayı incecik kıy, tuz ve limonla ov, dinlendir. [10]
+>Rendelenmiş havucu ekle, yağ ve sirkeyle karıştır.
+@tavuklu-s|4|15|12|saglikli,kolay|Akşam hafif olsun diyenlere.
+tavukgogsu=400,marul=300,domates=150,salatalik=120,misir=100,ekmek=60,zeytinyagi=30,limonsuyu=30,kekik=1,tuz=6
+>Tavuğu tuz ve kekikle ızgara yap, dinlendirip dilimle. [12]
+>Yeşillik ve sebzeleri karıştır, kızarmış ekmek küplerini ekle.
+>Yağ ve limonu gezdir, tavuğu üstüne diz.
+@mercimek-kofte|6|25|25|saglikli,etsiz,ekonomik,misafir|Gün sofrasının tatlı rekabeti.
+kmercimek=190,ibulgur=170,sogan=110,salca=36,bsalca=15,siviyag=50,ysogan=60,maydanoz=40,kimyon=4,pulbiber=4,limonsuyu=30,marul=150,tuz=10,su=600
+>Mercimeği suyunu çekene kadar haşla, sıcakken bulguru ekle, kapağını kapat. [25]
+>Soğanı yağda kavur, salçaları ekle, mercimeğe kat.
+>Yeşillikleri ve baharatı ekleyip yoğur, avucunda sık.
+>Marul ve limonla ver.
